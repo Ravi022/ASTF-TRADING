@@ -16,7 +16,7 @@ const values = [
   { title: "Market Expertise", text: "Deep knowledge of US, UK, European, MENA, and Southeast Asian regulatory and procurement requirements." },
   { title: "Reliable Logistics", text: "End-to-end trade support including export documentation, customs clearance, and last-mile delivery." },
   { title: "Competitive Pricing", text: "Long-term manufacturer relationships enabling us to offer competitive FOB and CIF pricing to global buyers." },
-  { title: "Sustainable Focus", text: "Actively expanding our green product portfolio with Biochar and Biopallet for ESG-conscious supply chains." },
+  { title: "Sustainable Focus", text: "Actively expanding our green product portfolio with Biochar and Woodpellet for ESG-conscious supply chains." },
   { title: "Responsive Service", text: "Dedicated account managers with fast turnaround on RFQs, technical queries, and order updates." },
 ];
 
@@ -45,7 +45,7 @@ export default function AboutPage() {
                 title="Connecting Global Supply with Global Demand"
               />
               <p className="mt-6 text-sm leading-8 text-brand-text-muted">
-                ASTF Trading was founded with a clear mission: to make quality industrial products accessible to buyers across the world, regardless of geography or market complexity. We source, trade, and deliver eight categories of industrial and sustainable products — from Ductile Iron Pipes and Seamless Steel to Biochar and Biopallets.
+                ASTF Trading was founded with a clear mission: to make quality industrial products accessible to buyers across the world, regardless of geography or market complexity. We source, trade, and deliver eight categories of industrial and sustainable products — from Ductile Iron Pipes and Seamless Steel to Biochar and Woodpellets.
               </p>
               <p className="mt-4 text-sm leading-8 text-brand-text-muted">
                 Operating across the United States, United Kingdom, Europe, Middle East & North Africa, and Southeast Asia (Thailand, Vietnam, Indonesia, Malaysia), we combine product expertise with global trade knowledge to simplify procurement for our clients.

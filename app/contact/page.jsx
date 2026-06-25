@@ -7,7 +7,7 @@ import { Mail, MapPin, Globe, Clock } from "lucide-react";
 export const metadata = {
   title: "Contact ASTF Trading | Request a Quote",
   description:
-    "Contact ASTF Trading to request a quote for Ductile Iron Pipes, DI Fittings, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Biopallets, Biochar, and more.",
+    "Contact ASTF Trading to request a quote for Ductile Iron Pipes, DI Fittings, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, Biochar, and more.",
 };
 
 const contactDetails = [
@@ -85,7 +85,7 @@ export default function ContactPage() {
                     "Seamless Pipe",
                     "Stainless Steel Pipe",
                     "NBR Latex Gloves",
-                    "Biopallet",
+                    "Woodpellet",
                     "Biochar",
                   ].map((p) => (
                     <li key={p} className="text-xs text-brand-text-muted flex items-center gap-2">

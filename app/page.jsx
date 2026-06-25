@@ -12,7 +12,7 @@ import { Globe } from "lucide-react";
 export const metadata = {
   title: "ASTF Trading | Global Industrial Products Supplier",
   description:
-    "ASTF Trading supplies Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Biopallets, and Biochar to US, UK, Europe, MENA, and Southeast Asia.",
+    "ASTF Trading supplies Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, and Biochar to US, UK, Europe, MENA, and Southeast Asia.",
 };
 
 const marketFlags = [
@@ -70,7 +70,7 @@ export default function HomePage() {
               <p className="mt-5 text-sm leading-8 text-brand-text-muted">
                 ASTF Trading is a globally connected industrial trading company with a mission to bridge
                 quality manufacturers with buyers worldwide. We supply eight distinct product categories —
-                from Ductile Iron Pipes and Seamless Steel to Biochar and Biopallets — with full logistics
+                from Ductile Iron Pipes and Seamless Steel to Biochar and Woodpellets — with full logistics
                 support from order to delivery.
               </p>
               <p className="mt-4 text-sm leading-8 text-brand-text-muted">

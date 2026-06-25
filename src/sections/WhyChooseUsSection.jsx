@@ -29,7 +29,7 @@ const reasons = [
   },
   {
     title: "Sustainable Products",
-    text: "Committed to the green economy with eco-forward products like Biochar and Biopallet for ESG-conscious buyers.",
+    text: "Committed to the green economy with eco-forward products like Biochar and Woodpellet for ESG-conscious buyers.",
     emoji: "🌱",
   },
 ];

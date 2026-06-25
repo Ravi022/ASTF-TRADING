@@ -7,7 +7,7 @@ import { products } from "@/data/siteData";
 export const metadata = {
   title: "Products | ASTF Trading — Industrial & Sustainable Supplies",
   description:
-    "Browse ASTF Trading's full product range: Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Biopallets, and Biochar.",
+    "Browse ASTF Trading's full product range: Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, and Biochar.",
 };
 
 export default function ProductsPage() {

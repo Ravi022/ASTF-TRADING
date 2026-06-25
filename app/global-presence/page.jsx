@@ -47,10 +47,10 @@ const markets = [
 ];
 
 const productsByMarket = [
-  { market: "US & Canada", products: "DI Pipes (AWWA C151), DI Fittings (AWWA C153), Manhole Covers (ASTM), Seamless Pipe (API 5L), SS Pipe, NBR Gloves, Biochar, Biopallet" },
-  { market: "UK & Europe", products: "DI Pipes (EN 545/ISO 2531), DI Fittings (EN 545), Manhole Covers (EN 124), SS Pipe (EN 10217), Biochar (EBC), Biopallet, NBR Gloves (EN 374/455)" },
+  { market: "US & Canada", products: "DI Pipes (AWWA C151), DI Fittings (AWWA C153), Manhole Covers (ASTM), Seamless Pipe (API 5L), SS Pipe, NBR Gloves, Biochar, Woodpellet" },
+  { market: "UK & Europe", products: "DI Pipes (EN 545/ISO 2531), DI Fittings (EN 545), Manhole Covers (EN 124), SS Pipe (EN 10217), Biochar (EBC), Woodpellet, NBR Gloves (EN 374/455)" },
   { market: "MENA", products: "DI Pipes, DI Fittings, Seamless Pipe, Manhole Covers, Stainless Steel Pipe, NBR Gloves" },
-  { market: "SEA (Thailand, Vietnam, Indonesia, Malaysia)", products: "DI Pipes, DI Fittings, Seamless Pipe, SS Pipe, Manhole Covers, NBR Gloves, Biochar, Biopallet" },
+  { market: "SEA (Thailand, Vietnam, Indonesia, Malaysia)", products: "DI Pipes, DI Fittings, Seamless Pipe, SS Pipe, Manhole Covers, NBR Gloves, Biochar, Woodpellet" },
 ];
 
 export default function GlobalPresencePage() {

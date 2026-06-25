@@ -61,7 +61,7 @@ export function ContactForm() {
           <option value="seamless-pipe">Seamless Pipe</option>
           <option value="stainless-steel-pipe">Stainless Steel Pipe</option>
           <option value="nbr-latex-gloves">NBR Latex Gloves</option>
-          <option value="biopallet">Biopallet</option>
+          <option value="woodpellet">Woodpellet</option>
           <option value="biochar">Biochar</option>
           <option value="other">Other / Multiple Products</option>
         </select>

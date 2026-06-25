@@ -32,10 +32,10 @@ export const heroSlides = [
     ctaTo: "/products/manhole-cover",
   },
   {
-    tag: "Biochar · Biopallet · Sustainable Products",
+    tag: "Biochar · Woodpellet · Sustainable Products",
     title: "Sustainable & Eco Products",
     subtitle:
-      "Innovative green products including Biochar soil enhancer, Biopallet biodegradable pallets, and NBR Latex Gloves.",
+      "Innovative green products including Biochar soil enhancer, Woodpellet biomass fuel, and NBR Latex Gloves.",
     cta: "Discover Eco Products",
     ctaTo: "/products/biochar",
   },
@@ -337,45 +337,45 @@ export const products = [
     ],
   },
 
-  /************ Biopallet ******************/
+  /************ Woodpellet ******************/
   {
-    slug: "biopallet",
-    name: "Biopallet",
-    tagline: "Eco-friendly biodegradable pallets for sustainable supply chains",
+    slug: "woodpellet",
+    name: "Woodpellet",
+    tagline: "Premium biomass wood pellets for clean energy and industrial heating",
     overview:
-      "Biopallet is an innovative, biodegradable and recyclable alternative to traditional wooden and plastic pallets. Made from sustainable compressed biomass materials, Biopallets reduce carbon footprint while delivering superior load-bearing capacity.",
+      "Woodpellets are a high-density, low-moisture renewable fuel produced from compressed sawdust and forestry by-products. Woodpellets offer consistent calorific value, low ash content, and a sustainable alternative to coal and fossil fuels for power generation, industrial boilers, and residential heating.",
     image: "/images/sustainability/hero-plant.jpg",
     overviewImage: "/images/sustainability/Biomass_Pellets.jpeg",
-    imageAlt: "Biodegradable eco-friendly Biopallet for sustainable logistics",
+    imageAlt: "Premium wood pellets for renewable energy and industrial heating",
     specifications_table: [
-      ["Material", "Compressed Biomass / Recycled Fibre"],
-      ["Standard Size", "1200 × 1000 mm / 1200 × 800 mm"],
-      ["Load Capacity", "Up to 2,000 kg (dynamic) / 5,000 kg (static)"],
-      ["Weight", "10–14 kg (vs. 25+ kg for wood pallets)"],
-      ["Biodegradable", "Yes — fully compostable / recyclable"],
+      ["Material", "Compressed Sawdust / Forestry Residue"],
+      ["Diameter", "6 mm / 8 mm"],
+      ["Moisture Content", "< 10%"],
+      ["Calorific Value", "4,700 – 4,900 kcal/kg"],
+      ["Ash Content", "< 0.7%"],
     ],
     standards_table: [
-      ["EU Pallet Standard", "EUR / EPAL Compatible"],
-      ["ISPM 15", "Exempt (no fumigation required)"],
-      ["Food Safety", "FDA / EU Food Contact Approved"],
-      ["Fire Rating", "Self-extinguishing / Low smoke"],
+      ["ENplus", "A1 / A2 Certified"],
+      ["DINplus", "Certified Grade"],
+      ["Sustainable Forestry", "FSC / PEFC Sourced"],
+      ["Bulk Density", "≥ 600 kg/m³"],
     ],
     applications: [
       {
-        title: "Food & Beverage Export",
-        content: "ISPM-15 exempt pallets for hassle-free cross-border food and beverage shipments.",
+        title: "Industrial Boilers & CHP",
+        content: "Consistent, high-calorific fuel for industrial boilers and combined heat and power plants.",
       },
       {
-        title: "Pharmaceutical Logistics",
-        content: "Clean, contamination-free pallet solutions for pharmaceutical supply chains.",
+        title: "Power Generation",
+        content: "Renewable biomass fuel for co-firing and dedicated biomass power plants.",
       },
       {
-        title: "E-commerce & Retail",
-        content: "Lightweight, strong pallets ideal for e-commerce warehouses and retail distribution.",
+        title: "Residential Heating",
+        content: "Clean-burning pellets for pellet stoves and central heating systems.",
       },
       {
-        title: "Sustainable Supply Chains",
-        content: "Carbon-neutral pallet solutions for organisations committed to ESG and sustainability goals.",
+        title: "Export & Bulk Supply",
+        content: "Bulk and bagged wood pellet supply for global energy and heating markets.",
       },
     ],
   },
@@ -446,8 +446,8 @@ export const industries = [
     description: "Biochar soil enrichment and carbon-neutral farming solutions",
   },
   {
-    name: "Logistics & Supply Chain",
-    description: "Eco-friendly Biopallet solutions for sustainable global supply chains",
+    name: "Energy & Biomass",
+    description: "Premium Woodpellet fuel for industrial heating and renewable energy applications",
   },
 ];
 
@@ -533,7 +533,7 @@ export const timelineItems = [
   {
     year: "2020",
     title: "Sustainable Products Line",
-    description: "Launched Biochar and Biopallet product lines to serve the growing green economy.",
+    description: "Launched Biochar and Woodpellet product lines to serve the growing green economy.",
     major: false,
   },
   {

@@ -10,7 +10,7 @@ export const organizationSchema = {
   url: `${SITE_URL}/`,
   logo: `${SITE_URL}${LOGO_URL}`,
   description:
-    "ASTF Trading is a global industrial trading company supplying Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Biopallets, and Biochar to markets across the US, UK, Europe, MENA, and Southeast Asia.",
+    "ASTF Trading is a global industrial trading company supplying Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, and Biochar to markets across the US, UK, Europe, MENA, and Southeast Asia.",
   email: "info@astftrading.com",
   areaServed: ["United States", "United Kingdom", "Europe", "MENA", "Southeast Asia"],
 };
@@ -20,7 +20,7 @@ export const pageSeo = {
     path: "/",
     title: "ASTF Trading | Global Industrial Products Supplier",
     description:
-      "ASTF Trading supplies Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Biopallets, and Biochar to global markets including US, UK, Europe, MENA, and SEA.",
+      "ASTF Trading supplies Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, and Biochar to global markets including US, UK, Europe, MENA, and SEA.",
     h1: "Global Industrial Products Supplier",
     heroImageAlt: "ASTF Trading — global industrial products supplier",
     sectionTitle: "Industrial & Sustainable Products for Global Markets",
@@ -39,7 +39,7 @@ export const pageSeo = {
     path: "/products",
     title: "Products | ASTF Trading — Industrial & Sustainable Supplies",
     description:
-      "Browse ASTF Trading's full product range: Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Biopallets, and Biochar.",
+      "Browse ASTF Trading's full product range: Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, and Biochar.",
     h1: "Our Product Portfolio",
     heroImageAlt: "ASTF Trading industrial products — pipes, fittings, gloves, biochar",
     sectionTitle: "Industrial & Sustainable Products",
@@ -58,7 +58,7 @@ export const pageSeo = {
     path: "/contact",
     title: "Contact ASTF Trading | Request a Quote",
     description:
-      "Contact ASTF Trading to request a quote for Ductile Iron Pipes, DI Fittings, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Biopallets, Biochar, and more.",
+      "Contact ASTF Trading to request a quote for Ductile Iron Pipes, DI Fittings, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, Biochar, and more.",
     h1: "Request a Quote",
     heroImageAlt: "Contact ASTF Trading — request a product quote",
     sectionTitle: "Get in Touch with ASTF Trading",
@@ -128,15 +128,15 @@ export const productSeo = {
     standardsH2: "Certifications & Standards",
     schemaCategory: "NBR Nitrile Gloves",
   },
-  biopallet: {
-    title: "Biopallet Supplier | Eco-Friendly Biodegradable Pallets | ASTF Trading",
+  woodpellet: {
+    title: "Woodpellet Supplier | Premium Biomass Pellets | ASTF Trading",
     description:
-      "ASTF Trading supplies Biopallet — biodegradable, ISPM-15 exempt, sustainable pallets for food, pharma, and e-commerce supply chains globally.",
-    h1: "Biopallet",
-    overviewH2: "Biodegradable & Sustainable Biopallet",
-    applicationsH2: "Applications of Biopallets",
+      "ASTF Trading supplies premium ENplus certified woodpellets for industrial boilers, power generation, and residential heating globally.",
+    h1: "Woodpellet",
+    overviewH2: "Premium Biomass Woodpellets",
+    applicationsH2: "Applications of Woodpellets",
     standardsH2: "Standards & Certifications",
-    schemaCategory: "Biodegradable Pallets",
+    schemaCategory: "Wood Pellets",
   },
   biochar: {
     title: "Biochar Supplier | Premium Biochar for Soil & Carbon Markets | ASTF Trading",
@@ -187,7 +187,7 @@ export const sitemapPaths = [
   "/products/seamless-pipe",
   "/products/stainless-steel-pipe",
   "/products/nbr-latex-gloves",
-  "/products/biopallet",
+  "/products/woodpellet",
   "/products/biochar",
   "/global-presence",
   "/contact",

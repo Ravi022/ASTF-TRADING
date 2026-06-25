@@ -34,7 +34,7 @@ export function Footer() {
               </div>
             </Link>
             <p className="mt-4 text-sm leading-7 text-white/85">
-              ASTF Trading is a globally connected industrial trading company supplying pipes, fittings, manhole covers, gloves, biochar, biopallets, and more to buyers across US, UK, Europe, MENA, and Southeast Asia.
+              ASTF Trading is a globally connected industrial trading company supplying pipes, fittings, manhole covers, gloves, biochar, woodpellets, and more to buyers across US, UK, Europe, MENA, and Southeast Asia.
             </p>
             <div className="mt-4">
               <p className="font-condensed text-[10px] font-bold uppercase tracking-[0.14em] text-brand-orange mb-2">Markets Served</p>
