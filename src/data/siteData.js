@@ -57,8 +57,16 @@ export const products = [
     tagline: "High-strength centrifugal cast DI pipes for water & wastewater",
     overview:
       "Premium ductile iron pipes manufactured using centrifugal casting technology for exceptional strength, corrosion resistance, and hydraulic efficiency. Ideal for potable water, wastewater, and municipal infrastructure projects across global markets.",
-    image: "/images/products/di-pipe-hero.jpg",
+    image: "/images/di-pipes/Photo_1_Hero.png",
+    overviewImage: "/images/di-pipes/rashmi-di-pipe-hero-image.png",
     imageAlt: "Ductile iron pipes for water transmission and distribution infrastructure",
+    gallery: [
+      { src: "/images/di-pipes/rashmi-di-pipe-image-1.png", alt: "Centrifugally cast ductile iron pipe for potable water transmission" },
+      { src: "/images/di-pipes/rashmi-di-pipe-image-2.png", alt: "High-strength DI pipe with corrosion-resistant lining" },
+      { src: "/images/di-pipes/rashmi-di-pipe-image-3.png", alt: "Blue coated ductile iron pipe for municipal infrastructure" },
+      { src: "/images/di-pipes/rashmi-di-pipe-image-4.png", alt: "Ductile iron water supply pipe for municipal projects" },
+      { src: "/images/di-pipes/rashmi-di-pipe-image-5.png", alt: "DI pipe for underground water distribution networks" },
+    ],
     specifications_table: [
       ["Material", "Ductile Iron (GGG-50 / Grade 65-45-12)"],
       ["Diameter Range", "DN 80 – DN 2000"],
@@ -99,8 +107,17 @@ export const products = [
     tagline: "Precision fittings for leak-proof, long-lasting pipeline systems",
     overview:
       "A comprehensive range of ductile iron fittings engineered for superior sealing and long-term reliability. Available in mechanical joint, push-on, and flanged types for all pipeline configurations.",
-    image: "/images/products/di-fittings-hero.jpg",
+    image: "/images/di-fittings/rashmi-fittings-hero-compact-mechanical-joint-tee.png",
+    overviewImage: "/images/di-fittings/rashmi-fittings-hero-compact-mechanical-joint-tee.png",
     imageAlt: "Ductile iron fittings for water and wastewater pipeline systems",
+    gallery: [
+      { src: "/images/di-fittings/rashmi-fittings-bend-22-5-deg.png", alt: "DI bend 22.5 degree fitting" },
+      { src: "/images/di-fittings/rashmi-fittings-bend-45-deg.png", alt: "DI bend 45 degree fitting" },
+      { src: "/images/di-fittings/rashmi-fittings-bend-90-deg.png", alt: "DI bend 90 degree fitting" },
+      { src: "/images/di-fittings/rashmi-fittings-reducer.png", alt: "DI reducer fitting" },
+      { src: "/images/di-fittings/rashmi-fittings-large-end-bell.png", alt: "DI large end bell fitting" },
+      { src: "/images/di-fittings/rashmi-fittings-long-sleeve.png", alt: "DI long sleeve fitting" },
+    ],
     specifications_table: [
       ["Diameter Range", "DN 80 – DN 1200"],
       ["Types", "Bends, Tees, Reducers, Flanged, Sleeve"],
@@ -141,8 +158,15 @@ export const products = [
     tagline: "Heavy-duty access solutions for roads, highways & utilities",
     overview:
       "High-performance manhole covers and municipal castings engineered for urban and industrial infrastructure. Available from light to extra heavy-duty load classes, meeting international standards for safety and durability.",
-    image: "/images/products/manhole-hero.jpg",
+    image: "/images/di-manhole-covers/hero-image.png",
+    overviewImage: "/images/di-manhole-covers/rashmi-solid-casting -iron-circular-cover.png",
     imageAlt: "Heavy-duty manhole covers and municipal castings for urban infrastructure",
+    gallery: [
+      { src: "/images/di-manhole-covers/rashmi-surface-box-image.png", alt: "Heavy-duty municipal cover for roads and urban infrastructure" },
+      { src: "/images/di-manhole-covers/rashmi-casting-iron-grate.png", alt: "Ductile iron drainage grating for stormwater management" },
+      { src: "/images/di-manhole-covers/rashmi-casting-iron-grate-2-image.png", alt: "Heavy-duty municipal grating for road and pavement drainage" },
+      { src: "/images/di-manhole-covers/rashmi-solid-casting -iron-circular-cover.png", alt: "Solid cast iron circular manhole cover" },
+    ],
     specifications_table: [
       ["Material", "Ductile Iron / Grey Cast Iron"],
       ["Load Classes", "A15 to F900 (EN 124)"],
@@ -183,8 +207,14 @@ export const products = [
     tagline: "High-pressure seamless steel pipes for critical industrial applications",
     overview:
       "Industrial-grade seamless steel pipes manufactured without a weld seam for superior strength and reliability under high pressure. Widely used in oil & gas, petrochemical, power generation, and process industries.",
-    image: "/images/products/seamless-pipe-hero.jpg",
+    image: "/images/di-flanged-pipes/hero-image.png",
+    overviewImage: "/images/di-flanged-pipes/rashmi-250mm-4000mm-flanged-pipe.png",
     imageAlt: "Seamless steel pipes for oil, gas and industrial applications",
+    gallery: [
+      { src: "/images/di-flanged-pipes/rashmi-250mm-1000mm-flanged-pipes.png", alt: "Industrial steel pipe for high-pressure applications" },
+      { src: "/images/di-flanged-pipes/rashmi-250mm-2000mm-flanged-pipes.png", alt: "Steel pipe with flanged joint for industrial use" },
+      { src: "/images/di-flanged-pipes/rashmi-250mm-4000mm-flanged-pipe.png", alt: "Large diameter steel pipe for industrial infrastructure" },
+    ],
     specifications_table: [
       ["Material", "Carbon Steel / Alloy Steel"],
       ["Outer Diameter", "1/8\" – 24\" (10 mm – 610 mm)"],
@@ -225,8 +255,14 @@ export const products = [
     tagline: "Corrosion-resistant stainless steel pipes for demanding environments",
     overview:
       "High-grade stainless steel pipes offering exceptional corrosion resistance, hygiene, and longevity. Suitable for food & beverage, pharmaceutical, chemical processing, and marine applications.",
-    image: "/images/products/ss-pipe-hero.jpg",
+    image: "/images/rashmi-lock-rj/rashmi-lock-pipe-hero-image.png",
+    overviewImage: "/images/rashmi-lock-rj/rashmi-di-lock-pipe-image-1.png",
     imageAlt: "Stainless steel pipes for food, pharma and chemical industries",
+    gallery: [
+      { src: "/images/rashmi-lock-rj/rashmi-di-lock-pipe-image-1.png", alt: "Industrial pipe for high-precision applications" },
+      { src: "/images/rashmi-lock-rj/rashmi-di-lock-pipe-image-2.png", alt: "Steel pipe with precision joint system" },
+      { src: "/images/rashmi-lock-rj/rashmi-di-lock-pipe-image-3.png", alt: "High-grade industrial pipe for process industries" },
+    ],
     specifications_table: [
       ["Grades", "SS 304, 304L, 316, 316L, 321, 310S, 2205 Duplex"],
       ["Outer Diameter", "6 mm – 2000 mm"],
@@ -267,7 +303,6 @@ export const products = [
     tagline: "Industrial-grade NBR gloves for superior protection & comfort",
     overview:
       "High-quality Nitrile Butadiene Rubber (NBR) examination and industrial gloves offering excellent chemical resistance, puncture resistance, and latex-free protection. Ideal for medical, industrial, food service, and laboratory use.",
-    image: "/images/products/nbr-gloves-hero.jpg",
     imageAlt: "NBR latex-free nitrile gloves for medical and industrial protection",
     specifications_table: [
       ["Material", "Nitrile Butadiene Rubber (NBR)"],
@@ -309,7 +344,8 @@ export const products = [
     tagline: "Eco-friendly biodegradable pallets for sustainable supply chains",
     overview:
       "Biopallet is an innovative, biodegradable and recyclable alternative to traditional wooden and plastic pallets. Made from sustainable compressed biomass materials, Biopallets reduce carbon footprint while delivering superior load-bearing capacity.",
-    image: "/images/products/biopallet-hero.jpg",
+    image: "/images/sustainability/hero-plant.jpg",
+    overviewImage: "/images/sustainability/Biomass_Pellets.jpeg",
     imageAlt: "Biodegradable eco-friendly Biopallet for sustainable logistics",
     specifications_table: [
       ["Material", "Compressed Biomass / Recycled Fibre"],
@@ -351,7 +387,8 @@ export const products = [
     tagline: "Premium biochar for soil enrichment, carbon sequestration & more",
     overview:
       "High-quality biochar produced through controlled pyrolysis of agricultural and forestry biomass. Biochar improves soil fertility, water retention, and microbial activity while locking carbon in the soil for centuries — a powerful tool for sustainable agriculture and carbon markets.",
-    image: "/images/products/biochar-hero.jpg",
+    image: "/images/sustainability/Biomass_Pellets.jpeg",
+    overviewImage: "/images/sustainability/Biomass_Pellets.jpeg",
     imageAlt: "Premium biochar for soil enrichment and carbon sequestration",
     specifications_table: [
       ["Feedstock", "Agricultural waste / Wood chips / Rice husk"],

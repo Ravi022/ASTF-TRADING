@@ -13,7 +13,7 @@ export const metadata = {
 export default function ProductsPage() {
   return (
     <>
-      <PageHero>
+      <PageHero image="/pages-images/products-hero-bg-image.png" imageAlt="ASTF Trading industrial products portfolio">
         <p className="font-condensed text-xs font-bold uppercase tracking-[0.22em] text-brand-orange">
           Our Products
         </p>
