@@ -1,6 +1,6 @@
 export const heroSlides = [
   {
-    tag: "ASTF Trading — Global Industrial Supplies",
+    tag: "ASTF TRADING — Global Industrial Supplies",
     title: "Premium Industrial Products for Global Markets",
     subtitle:
       "Connecting manufacturers and buyers across US, UK, Europe, MENA and Southeast Asia with quality-assured industrial commodities.",
@@ -32,12 +32,12 @@ export const heroSlides = [
     ctaTo: "/products/manhole-cover",
   },
   {
-    tag: "Biochar · Woodpellet · Sustainable Products",
+    tag: "Woodchar · Woodpellet · Sustainable Products",
     title: "Sustainable & Eco Products",
     subtitle:
-      "Innovative green products including Biochar soil enhancer, Woodpellet biomass fuel, and NBR Latex Gloves.",
+      "Innovative green products including Woodchar soil enhancer, Woodpellet biomass fuel, and NBR Latex Gloves.",
     cta: "Discover Eco Products",
-    ctaTo: "/products/biochar",
+    ctaTo: "/products/woodchar",
   },
 ];
 
@@ -57,15 +57,15 @@ export const products = [
     tagline: "High-strength centrifugal cast DI pipes for water & wastewater",
     overview:
       "Premium ductile iron pipes manufactured using centrifugal casting technology for exceptional strength, corrosion resistance, and hydraulic efficiency. Ideal for potable water, wastewater, and municipal infrastructure projects across global markets.",
-    image: "/images/di-pipes/Photo_1_Hero.png",
-    overviewImage: "/images/di-pipes/rashmi-di-pipe-hero-image.png",
+    image: "/images/di-pipe/Photo_1_Hero.png",
+    overviewImage: "/images/di-pipe/rashmi-di-pipe-hero-image.png",
     imageAlt: "Ductile iron pipes for water transmission and distribution infrastructure",
     gallery: [
-      { src: "/images/di-pipes/rashmi-di-pipe-image-1.png", alt: "Centrifugally cast ductile iron pipe for potable water transmission" },
-      { src: "/images/di-pipes/rashmi-di-pipe-image-2.png", alt: "High-strength DI pipe with corrosion-resistant lining" },
-      { src: "/images/di-pipes/rashmi-di-pipe-image-3.png", alt: "Blue coated ductile iron pipe for municipal infrastructure" },
-      { src: "/images/di-pipes/rashmi-di-pipe-image-4.png", alt: "Ductile iron water supply pipe for municipal projects" },
-      { src: "/images/di-pipes/rashmi-di-pipe-image-5.png", alt: "DI pipe for underground water distribution networks" },
+      { src: "/images/di-pipe/rashmi-di-pipe-image-1.png", alt: "Centrifugally cast ductile iron pipe for potable water transmission" },
+      { src: "/images/di-pipe/rashmi-di-pipe-image-2.png", alt: "High-strength DI pipe with corrosion-resistant lining" },
+      { src: "/images/di-pipe/rashmi-di-pipe-image-3.png", alt: "Blue coated ductile iron pipe for municipal infrastructure" },
+      { src: "/images/di-pipe/rashmi-di-pipe-image-4.png", alt: "Ductile iron water supply pipe for municipal projects" },
+      { src: "/images/di-pipe/rashmi-di-pipe-image-5.png", alt: "DI pipe for underground water distribution networks" },
     ],
     specifications_table: [
       ["Material", "Ductile Iron (GGG-50 / Grade 65-45-12)"],
@@ -107,10 +107,13 @@ export const products = [
     tagline: "Precision fittings for leak-proof, long-lasting pipeline systems",
     overview:
       "A comprehensive range of ductile iron fittings engineered for superior sealing and long-term reliability. Available in mechanical joint, push-on, and flanged types for all pipeline configurations.",
-    image: "/images/di-fittings/rashmi-fittings-hero-compact-mechanical-joint-tee.png",
+    image: "/images/di-fittings/hero.png",
     overviewImage: "/images/di-fittings/rashmi-fittings-hero-compact-mechanical-joint-tee.png",
     imageAlt: "Ductile iron fittings for water and wastewater pipeline systems",
     gallery: [
+      { src: "/images/di-fittings/hero.png", alt: "Ductile iron fittings range for pipeline systems" },
+      { src: "/images/di-fittings/rashmi-fittings-hero-compact-mechanical-joint-tee.png", alt: "DI compact mechanical joint tee fitting" },
+      { src: "/images/di-fittings/rashmi-fittings-bend-1-25-deg.png", alt: "DI bend 11.25 degree fitting" },
       { src: "/images/di-fittings/rashmi-fittings-bend-22-5-deg.png", alt: "DI bend 22.5 degree fitting" },
       { src: "/images/di-fittings/rashmi-fittings-bend-45-deg.png", alt: "DI bend 45 degree fitting" },
       { src: "/images/di-fittings/rashmi-fittings-bend-90-deg.png", alt: "DI bend 90 degree fitting" },
@@ -207,13 +210,12 @@ export const products = [
     tagline: "High-pressure seamless steel pipes for critical industrial applications",
     overview:
       "Industrial-grade seamless steel pipes manufactured without a weld seam for superior strength and reliability under high pressure. Widely used in oil & gas, petrochemical, power generation, and process industries.",
-    image: "/images/di-flanged-pipes/hero-image.png",
-    overviewImage: "/images/di-flanged-pipes/rashmi-250mm-4000mm-flanged-pipe.png",
+    image: "/images/seamless-pipe/seamless-1.png",
+    overviewImage: "/images/seamless-pipe/seamless-2.png",
     imageAlt: "Seamless steel pipes for oil, gas and industrial applications",
     gallery: [
-      { src: "/images/di-flanged-pipes/rashmi-250mm-1000mm-flanged-pipes.png", alt: "Industrial steel pipe for high-pressure applications" },
-      { src: "/images/di-flanged-pipes/rashmi-250mm-2000mm-flanged-pipes.png", alt: "Steel pipe with flanged joint for industrial use" },
-      { src: "/images/di-flanged-pipes/rashmi-250mm-4000mm-flanged-pipe.png", alt: "Large diameter steel pipe for industrial infrastructure" },
+      { src: "/images/seamless-pipe/seamless-1.png", alt: "Seamless steel pipe for high-pressure oil and gas applications" },
+      { src: "/images/seamless-pipe/seamless-2.png", alt: "Industrial seamless steel pipe for petrochemical and process industries" },
     ],
     specifications_table: [
       ["Material", "Carbon Steel / Alloy Steel"],
@@ -255,13 +257,12 @@ export const products = [
     tagline: "Corrosion-resistant stainless steel pipes for demanding environments",
     overview:
       "High-grade stainless steel pipes offering exceptional corrosion resistance, hygiene, and longevity. Suitable for food & beverage, pharmaceutical, chemical processing, and marine applications.",
-    image: "/images/rashmi-lock-rj/rashmi-lock-pipe-hero-image.png",
-    overviewImage: "/images/rashmi-lock-rj/rashmi-di-lock-pipe-image-1.png",
+    image: "/images/stainless-steel-pipe/stainless-1.png",
+    overviewImage: "/images/stainless-steel-pipe/stainless-2.png",
     imageAlt: "Stainless steel pipes for food, pharma and chemical industries",
     gallery: [
-      { src: "/images/rashmi-lock-rj/rashmi-di-lock-pipe-image-1.png", alt: "Industrial pipe for high-precision applications" },
-      { src: "/images/rashmi-lock-rj/rashmi-di-lock-pipe-image-2.png", alt: "Steel pipe with precision joint system" },
-      { src: "/images/rashmi-lock-rj/rashmi-di-lock-pipe-image-3.png", alt: "High-grade industrial pipe for process industries" },
+      { src: "/images/stainless-steel-pipe/stainless-1.png", alt: "Stainless steel pipe for food and pharmaceutical applications" },
+      { src: "/images/stainless-steel-pipe/stainless-2.png", alt: "Corrosion-resistant stainless steel pipe for chemical processing" },
     ],
     specifications_table: [
       ["Grades", "SS 304, 304L, 316, 316L, 321, 310S, 2205 Duplex"],
@@ -303,7 +304,14 @@ export const products = [
     tagline: "Industrial-grade NBR gloves for superior protection & comfort",
     overview:
       "High-quality Nitrile Butadiene Rubber (NBR) examination and industrial gloves offering excellent chemical resistance, puncture resistance, and latex-free protection. Ideal for medical, industrial, food service, and laboratory use.",
+    image: "/images/nbr-latext-gloves/medical-gloves.png",
+    overviewImage: "/images/nbr-latext-gloves/research-gloves.png",
     imageAlt: "NBR latex-free nitrile gloves for medical and industrial protection",
+    gallery: [
+      { src: "/images/nbr-latext-gloves/medical-gloves.png", alt: "Medical grade NBR nitrile examination gloves" },
+      { src: "/images/nbr-latext-gloves/gloves-2.png", alt: "Industrial NBR latex-free nitrile gloves" },
+      { src: "/images/nbr-latext-gloves/research-gloves.png", alt: "Laboratory and research grade NBR nitrile gloves" },
+    ],
     specifications_table: [
       ["Material", "Nitrile Butadiene Rubber (NBR)"],
       ["Sizes", "XS / S / M / L / XL / XXL"],
@@ -344,9 +352,15 @@ export const products = [
     tagline: "Premium biomass wood pellets for clean energy and industrial heating",
     overview:
       "Woodpellets are a high-density, low-moisture renewable fuel produced from compressed sawdust and forestry by-products. Woodpellets offer consistent calorific value, low ash content, and a sustainable alternative to coal and fossil fuels for power generation, industrial boilers, and residential heating.",
-    image: "/images/sustainability/hero-plant.jpg",
-    overviewImage: "/images/sustainability/Biomass_Pellets.jpeg",
+    image: "/images/woodpellet/hero-image-1.png",
+    overviewImage: "/images/woodpellet/images-2.png",
     imageAlt: "Premium wood pellets for renewable energy and industrial heating",
+    gallery: [
+      { src: "/images/woodpellet/hero-image-1.png", alt: "Premium ENplus certified wood pellets for industrial heating" },
+      { src: "/images/woodpellet/images-2.png", alt: "Bulk wood pellet supply for biomass power generation" },
+      { src: "/images/woodpellet/images-3.png", alt: "High-density wood pellets for clean energy applications" },
+      { src: "/images/sustainability/Biomass_Pellets.jpeg", alt: "Biomass wood pellets for renewable energy and CHP plants" },
+    ],
     specifications_table: [
       ["Material", "Compressed Sawdust / Forestry Residue"],
       ["Diameter", "6 mm / 8 mm"],
@@ -380,16 +394,23 @@ export const products = [
     ],
   },
 
-  /************ Biochar ******************/
+  /************ Woodchar ******************/
   {
-    slug: "biochar",
-    name: "Biochar",
-    tagline: "Premium biochar for soil enrichment, carbon sequestration & more",
+    slug: "woodchar",
+    name: "Woodchar",
+    tagline: "Premium woodchar for soil enrichment, carbon sequestration & more",
     overview:
-      "High-quality biochar produced through controlled pyrolysis of agricultural and forestry biomass. Biochar improves soil fertility, water retention, and microbial activity while locking carbon in the soil for centuries — a powerful tool for sustainable agriculture and carbon markets.",
-    image: "/images/sustainability/Biomass_Pellets.jpeg",
-    overviewImage: "/images/sustainability/Biomass_Pellets.jpeg",
-    imageAlt: "Premium biochar for soil enrichment and carbon sequestration",
+      "High-quality woodchar produced through controlled pyrolysis of agricultural and forestry biomass. Woodchar improves soil fertility, water retention, and microbial activity while locking carbon in the soil for centuries — a powerful tool for sustainable agriculture and carbon markets.",
+    image: "/images/woodchar/woodchar-1.jpeg",
+    overviewImage: "/images/woodchar/woodchar-2.jpeg",
+    imageAlt: "Premium woodchar for soil enrichment and carbon sequestration",
+    gallery: [
+      { src: "/images/woodchar/woodchar-1.jpeg", alt: "Premium woodchar for soil enrichment and agriculture" },
+      { src: "/images/woodchar/woodchar-2.jpeg", alt: "High-carbon woodchar for carbon sequestration markets" },
+      { src: "/images/woodchar/woodchar-3.jpeg", alt: "Woodchar soil amendment for improved crop yields" },
+      { src: "/images/woodchar/woodchar-4.jpeg", alt: "EBC certified woodchar for sustainable farming" },
+      { src: "/images/woodchar/woodchar-5.jpeg", alt: "Woodchar for composting, horticulture and water filtration" },
+    ],
     specifications_table: [
       ["Feedstock", "Agricultural waste / Wood chips / Rice husk"],
       ["Carbon Content", "> 70% (EBC / IBI certified grades)"],
@@ -398,8 +419,8 @@ export const products = [
       ["Particle Size", "0–2 mm / 2–6 mm / 6–12 mm (customisable)"],
     ],
     standards_table: [
-      ["European Biochar Certificate", "EBC (Premium / Basic)"],
-      ["International Biochar Initiative", "IBI Standards"],
+      ["European Woodchar Certificate", "EBC (Premium / Basic)"],
+      ["International Woodchar Initiative", "IBI Standards"],
       ["Carbon Sequestration", "Verified Carbon Standard (VCS)"],
       ["Organic Certification", "OMRI Listed / EU Organic compatible"],
     ],
@@ -414,11 +435,11 @@ export const products = [
       },
       {
         title: "Composting & Horticulture",
-        content: "Biochar-compost blends for commercial horticulture, nurseries, and urban landscaping.",
+        content: "Woodchar-compost blends for commercial horticulture, nurseries, and urban landscaping.",
       },
       {
         title: "Water Filtration",
-        content: "Activated biochar for water purification, removing heavy metals and organic contaminants.",
+        content: "Activated woodchar for water purification, removing heavy metals and organic contaminants.",
       },
     ],
   },
@@ -443,7 +464,7 @@ export const industries = [
   },
   {
     name: "Sustainable Agriculture",
-    description: "Biochar soil enrichment and carbon-neutral farming solutions",
+    description: "Woodchar soil enrichment and carbon-neutral farming solutions",
   },
   {
     name: "Energy & Biomass",
@@ -482,31 +503,31 @@ export const regionalOffices = [
   {
     region: "India (Head Office)",
     address: "New Delhi, India",
-    role: "ASTF Trading — Headquarters",
+    role: "ASTF TRADING — Headquarters",
     highlight: true,
   },
   {
     region: "United States",
     address: "United States",
-    role: "ASTF Trading USA",
+    role: "ASTF TRADING USA",
     highlight: false,
   },
   {
     region: "United Kingdom",
     address: "London, United Kingdom",
-    role: "ASTF Trading UK",
+    role: "ASTF TRADING UK",
     highlight: false,
   },
   {
     region: "Middle East & North Africa",
     address: "Dubai, United Arab Emirates",
-    role: "ASTF Trading MENA",
+    role: "ASTF TRADING MENA",
     highlight: false,
   },
   {
     region: "Southeast Asia",
     address: "Bangkok, Thailand / Jakarta, Indonesia",
-    role: "ASTF Trading SEA",
+    role: "ASTF TRADING SEA",
     highlight: false,
   },
 ];
@@ -514,7 +535,7 @@ export const regionalOffices = [
 export const timelineItems = [
   {
     year: "2010",
-    title: "ASTF Trading Founded",
+    title: "ASTF TRADING Founded",
     description: "Established as a global trading company with a focus on industrial materials and sustainable products.",
     major: true,
   },
@@ -533,7 +554,7 @@ export const timelineItems = [
   {
     year: "2020",
     title: "Sustainable Products Line",
-    description: "Launched Biochar and Woodpellet product lines to serve the growing green economy.",
+    description: "Launched Woodchar and Woodpellet product lines to serve the growing green economy.",
     major: false,
   },
   {

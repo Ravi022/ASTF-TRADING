@@ -8,7 +8,7 @@ import { CheckCircle } from "lucide-react";
 export const metadata = {
   title: "About ASTF Trading | Global Industrial Trader",
   description:
-    "Learn about ASTF Trading — a globally connected industrial trading company supplying pipes, fittings, manhole covers, gloves, biochar, and more to markets worldwide.",
+    "Learn About ASTF Trading — a globally connected industrial trading company supplying pipes, fittings, manhole covers, gloves, woodchar, and more to markets worldwide.",
 };
 
 const values = [
@@ -16,7 +16,7 @@ const values = [
   { title: "Market Expertise", text: "Deep knowledge of US, UK, European, MENA, and Southeast Asian regulatory and procurement requirements." },
   { title: "Reliable Logistics", text: "End-to-end trade support including export documentation, customs clearance, and last-mile delivery." },
   { title: "Competitive Pricing", text: "Long-term manufacturer relationships enabling us to offer competitive FOB and CIF pricing to global buyers." },
-  { title: "Sustainable Focus", text: "Actively expanding our green product portfolio with Biochar and Woodpellet for ESG-conscious supply chains." },
+  { title: "Sustainable Focus", text: "Actively expanding our green product portfolio with Woodchar and Woodpellet for ESG-conscious supply chains." },
   { title: "Responsive Service", text: "Dedicated account managers with fast turnaround on RFQs, technical queries, and order updates." },
 ];
 
@@ -45,7 +45,7 @@ export default function AboutPage() {
                 title="Connecting Global Supply with Global Demand"
               />
               <p className="mt-6 text-sm leading-8 text-brand-text-muted">
-                ASTF Trading was founded with a clear mission: to make quality industrial products accessible to buyers across the world, regardless of geography or market complexity. We source, trade, and deliver eight categories of industrial and sustainable products — from Ductile Iron Pipes and Seamless Steel to Biochar and Woodpellets.
+                ASTF TRADING was founded with a clear mission: to make quality industrial products accessible to buyers across the world, regardless of geography or market complexity. We source, trade, and deliver eight categories of industrial and sustainable products — from Ductile Iron Pipes and Seamless Steel to Woodchar and Woodpellets.
               </p>
               <p className="mt-4 text-sm leading-8 text-brand-text-muted">
                 Operating across the United States, United Kingdom, Europe, Middle East & North Africa, and Southeast Asia (Thailand, Vietnam, Indonesia, Malaysia), we combine product expertise with global trade knowledge to simplify procurement for our clients.
@@ -77,35 +77,77 @@ export default function AboutPage() {
           <Reveal>
             <SectionHeader
               label="Our Journey"
-              title="ASTF Trading Milestones"
+              title="ASTF TRADING Milestones"
               centered
             />
           </Reveal>
-          <div className="mt-14 relative">
-            <div className="absolute left-4 top-0 bottom-0 w-[2px] bg-brand-orange/20 lg:left-1/2 lg:-translate-x-1/2" />
-            <div className="flex flex-col gap-10">
-              {timelineItems.map((item, idx) => (
-                <Reveal key={item.year} delay={idx * 0.06}>
-                  <div className={`relative flex gap-6 lg:gap-12 ${idx % 2 === 0 ? "lg:flex-row" : "lg:flex-row-reverse"}`}>
-                    <div className="relative pl-10 lg:pl-0 lg:w-1/2 lg:text-right">
-                      <div className="absolute left-0 top-1.5 h-4 w-4 rounded-full border-2 border-brand-orange bg-brand-mid lg:left-auto lg:right-0 lg:translate-x-1/2 lg:translate-y-0" style={idx % 2 !== 0 ? { left: 0, right: "auto", transform: "translateX(-50%)" } : {}} />
-                      <span className="font-display text-3xl text-brand-orange">{item.year}</span>
-                      <h3 className={`font-condensed text-sm font-bold uppercase tracking-[0.08em] text-brand-dark mt-1 ${item.major ? "text-base" : ""}`}>
-                        {item.title}
-                      </h3>
-                      <p className="mt-1.5 text-xs leading-6 text-brand-text-muted">{item.description}</p>
-                    </div>
-                    <div className="hidden lg:block lg:w-1/2" />
-                  </div>
-                </Reveal>
-              ))}
-            </div>
+
+          <div className="relative mx-auto mt-14 max-w-5xl">
+            <div
+              aria-hidden
+              className="absolute bottom-6 left-4 top-6 w-0.5 -translate-x-1/2 bg-brand-orange/30 md:left-1/2"
+            />
+
+            <ol className="flex flex-col">
+              {timelineItems.map((item, idx) => {
+                const isLeft = idx % 2 === 0;
+
+                return (
+                  <Reveal key={item.year} delay={idx * 0.06}>
+                    <li className="relative pb-12 last:pb-0 md:pb-16">
+                      <div
+                        className={`absolute left-4 top-2 z-10 h-3.5 w-3.5 -translate-x-1/2 rounded-full border-2 border-brand-orange md:left-1/2 ${
+                          item.major
+                            ? "bg-brand-orange shadow-[0_0_0_4px] shadow-brand-orange/20"
+                            : "bg-brand-mid shadow-[0_0_0_4px] shadow-brand-mid"
+                        }`}
+                        aria-hidden
+                      />
+
+                      <div className="grid md:grid-cols-2 md:items-start md:gap-16">
+                        {isLeft ? (
+                          <>
+                            <div className="pl-10 md:col-start-1 md:pl-0 md:pr-10 md:text-right">
+                              <p className="font-display text-3xl leading-none text-brand-orange md:text-4xl">
+                                {item.year}
+                              </p>
+                              <h3 className="mt-2 font-condensed text-sm font-bold uppercase tracking-[0.08em] text-brand-dark">
+                                {item.title}
+                              </h3>
+                              <p className="mt-2 max-w-md text-sm leading-7 text-brand-text-muted md:ml-auto">
+                                {item.description}
+                              </p>
+                            </div>
+                            <div className="hidden md:block md:col-start-2" aria-hidden />
+                          </>
+                        ) : (
+                          <>
+                            <div className="hidden md:block md:col-start-1" aria-hidden />
+                            <div className="pl-10 md:col-start-2 md:pl-10">
+                              <p className="font-display text-3xl leading-none text-brand-orange md:text-4xl">
+                                {item.year}
+                              </p>
+                              <h3 className="mt-2 font-condensed text-sm font-bold uppercase tracking-[0.08em] text-brand-dark">
+                                {item.title}
+                              </h3>
+                              <p className="mt-2 max-w-md text-sm leading-7 text-brand-text-muted">
+                                {item.description}
+                              </p>
+                            </div>
+                          </>
+                        )}
+                      </div>
+                    </li>
+                  </Reveal>
+                );
+              })}
+            </ol>
           </div>
         </div>
       </section>
 
       <CTASection
-        title="Partner with ASTF Trading"
+        title="Partner with ASTF TRADING"
         description="Contact us to discuss your product requirements, market needs, and how we can support your procurement goals."
       />
     </>

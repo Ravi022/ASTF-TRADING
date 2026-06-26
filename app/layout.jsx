@@ -17,9 +17,9 @@ const manrope = Manrope({
 });
 
 export const metadata = {
-  title: "ASTF Trading | Global Industrial Products Supplier",
+  title: "ASTF TRADING | Global Industrial Products Supplier",
   description:
-    "ASTF Trading supplies Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, and Biochar to markets across the US, UK, Europe, MENA, and Southeast Asia.",
+    "ASTF TRADING supplies Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, and Woodchar to markets across the US, UK, Europe, MENA, and Southeast Asia.",
   icons: {
     icon: "/favicon.ico",
   },

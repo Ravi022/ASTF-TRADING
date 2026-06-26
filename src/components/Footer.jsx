@@ -27,14 +27,14 @@ export function Footer() {
                 A
               </div>
               <div className="flex flex-col">
-                <span className="font-display text-lg leading-none text-white">ASTF Trading</span>
+                <span className="font-display text-lg leading-none text-white">ASTF TRADING</span>
                 <span className="font-condensed text-[9px] font-bold uppercase tracking-[0.2em] text-brand-orange">
                   Global Industrial Supplier
                 </span>
               </div>
             </Link>
             <p className="mt-4 text-sm leading-7 text-white/85">
-              ASTF Trading is a globally connected industrial trading company supplying pipes, fittings, manhole covers, gloves, biochar, woodpellets, and more to buyers across US, UK, Europe, MENA, and Southeast Asia.
+              ASTF TRADING is a globally connected industrial trading company supplying pipes, fittings, manhole covers, gloves, woodchar, woodpellets, and more to buyers across US, UK, Europe, MENA, and Southeast Asia.
             </p>
             <div className="mt-4">
               <p className="font-condensed text-[10px] font-bold uppercase tracking-[0.14em] text-brand-orange mb-2">Markets Served</p>
@@ -93,7 +93,7 @@ export function Footer() {
 
       <div className="border-t border-white/8 py-5">
         <div className="section-shell flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-xs text-white/70">© {year} ASTF Trading. All rights reserved.</p>
+          <p className="text-xs text-white/70">© {year} ASTF TRADING. All rights reserved.</p>
           <p className="text-xs text-white/70">
             Global Industrial & Sustainable Products Supplier
           </p>

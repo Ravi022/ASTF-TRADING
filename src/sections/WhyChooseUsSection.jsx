@@ -29,7 +29,7 @@ const reasons = [
   },
   {
     title: "Sustainable Products",
-    text: "Committed to the green economy with eco-forward products like Biochar and Woodpellet for ESG-conscious buyers.",
+    text: "Committed to the green economy with eco-forward products like Woodchar and Woodpellet for ESG-conscious buyers.",
     emoji: "🌱",
   },
 ];
@@ -58,8 +58,8 @@ export function WhyChooseUsSection() {
       <div className="section-shell relative z-10">
         <Reveal>
           <SectionHeader
-            label="Why Choose ASTF Trading"
-            title="Why Partner with ASTF Trading"
+            label="Why Choose ASTF TRADING"
+            title="Why Partner with ASTF TRADING"
             centered
           />
         </Reveal>

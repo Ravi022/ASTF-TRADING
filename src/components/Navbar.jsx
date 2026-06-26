@@ -94,7 +94,7 @@ export function Navbar() {
             A
           </div>
           <div className="hidden flex-col sm:flex">
-            <span className="font-display text-lg leading-none text-white">ASTF Trading</span>
+            <span className="font-display text-lg leading-none text-white">ASTF TRADING</span>
             <span className="font-condensed text-[9px] font-bold uppercase tracking-[0.2em] text-brand-orange">
               Global Industrial Supplier
             </span>

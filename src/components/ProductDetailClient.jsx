@@ -155,7 +155,7 @@ export function ProductDetailClient({ productSlug }) {
             <span className="text-brand-silver/70">{product.name}</span>
           </nav>
           <p className="font-condensed text-xs font-bold uppercase tracking-[0.22em] text-brand-orange">
-            ASTF Trading
+            ASTF TRADING
           </p>
           <h1 className="font-display mt-4 text-4xl leading-tight text-white md:text-6xl">{productSeo.h1}</h1>
           <p className="mt-5 max-w-2xl text-base leading-8 text-brand-text-light/80">{product.overview}</p>
@@ -194,13 +194,13 @@ export function ProductDetailClient({ productSlug }) {
                     </div>
                     {overviewImageSrc && (
                       <div
-                        className="rounded-2xl border border-brand-dark/10 overflow-hidden cursor-pointer group relative flex items-center justify-center h-[380px] bg-white p-4"
+                        className="rounded-2xl border border-brand-dark/10 overflow-hidden cursor-pointer group relative h-[380px] bg-brand-mid"
                         onClick={() => openLightbox(0)}
                       >
                         <img
                           src={overviewImageSrc}
                           alt={product.imageAlt ?? product.name}
-                          className="max-h-full max-w-full object-contain transition-transform duration-700 group-hover:scale-105"
+                          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
                         />
                       </div>
                     )}
@@ -253,14 +253,16 @@ export function ProductDetailClient({ productSlug }) {
                       initial={{ opacity: 0, y: 20 }}
                       animate={{ opacity: 1, y: 0 }}
                       transition={{ duration: 0.4, delay: idx * 0.06 }}
-                      className="group relative cursor-pointer overflow-hidden rounded-2xl border border-brand-dark/8 bg-white shadow-sm transition-shadow duration-300 hover:shadow-xl"
+                      className="group relative cursor-pointer overflow-hidden rounded-2xl border border-brand-dark/8 bg-brand-mid shadow-sm transition-shadow duration-300 hover:shadow-xl"
                       onClick={() => openLightbox(idx)}
                     >
-                      <img
-                        src={item.src}
-                        alt={item.alt}
-                        className="h-56 w-full object-contain p-2 transition-transform duration-700 group-hover:scale-110"
-                      />
+                      <div className="aspect-[4/3] overflow-hidden">
+                        <img
+                          src={item.src}
+                          alt={item.alt}
+                          className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                        />
+                      </div>
                       <div className="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/60 to-transparent px-4 pb-3 pt-8 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
                         <p className="font-condensed text-[10px] font-bold uppercase tracking-[0.12em] text-white/90">
                           {product.name} — {idx + 1} of {allImages.length}
@@ -277,7 +279,7 @@ export function ProductDetailClient({ productSlug }) {
 
       <CTASection
         title={`Request a Quote for ${product.name}`}
-        description="Contact ASTF Trading for pricing, specifications, and delivery timelines for your target market."
+        description="Contact ASTF TRADING for pricing, specifications, and delivery timelines for your target market."
       />
 
       {lightboxOpen && (

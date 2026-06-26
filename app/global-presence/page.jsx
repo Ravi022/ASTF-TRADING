@@ -5,9 +5,9 @@ import { CTASection } from "@/components/CTASection";
 import { MapPin, Globe } from "lucide-react";
 
 export const metadata = {
-  title: "Global Presence | ASTF Trading",
+  title: "Global Presence | ASTF TRADING",
   description:
-    "ASTF Trading operates across US, UK, Europe, MENA, and Southeast Asia — supplying industrial products with reliable logistics and local market expertise.",
+    "ASTF TRADING operates across US, UK, Europe, MENA, and Southeast Asia — supplying industrial products with reliable logistics and local market expertise.",
 };
 
 const markets = [
@@ -47,10 +47,10 @@ const markets = [
 ];
 
 const productsByMarket = [
-  { market: "US & Canada", products: "DI Pipes (AWWA C151), DI Fittings (AWWA C153), Manhole Covers (ASTM), Seamless Pipe (API 5L), SS Pipe, NBR Gloves, Biochar, Woodpellet" },
-  { market: "UK & Europe", products: "DI Pipes (EN 545/ISO 2531), DI Fittings (EN 545), Manhole Covers (EN 124), SS Pipe (EN 10217), Biochar (EBC), Woodpellet, NBR Gloves (EN 374/455)" },
+  { market: "US & Canada", products: "DI Pipes (AWWA C151), DI Fittings (AWWA C153), Manhole Covers (ASTM), Seamless Pipe (API 5L), SS Pipe, NBR Gloves, Woodchar, Woodpellet" },
+  { market: "UK & Europe", products: "DI Pipes (EN 545/ISO 2531), DI Fittings (EN 545), Manhole Covers (EN 124), SS Pipe (EN 10217), Woodchar (EBC), Woodpellet, NBR Gloves (EN 374/455)" },
   { market: "MENA", products: "DI Pipes, DI Fittings, Seamless Pipe, Manhole Covers, Stainless Steel Pipe, NBR Gloves" },
-  { market: "SEA (Thailand, Vietnam, Indonesia, Malaysia)", products: "DI Pipes, DI Fittings, Seamless Pipe, SS Pipe, Manhole Covers, NBR Gloves, Biochar, Woodpellet" },
+  { market: "SEA (Thailand, Vietnam, Indonesia, Malaysia)", products: "DI Pipes, DI Fittings, Seamless Pipe, SS Pipe, Manhole Covers, NBR Gloves, Woodchar, Woodpellet" },
 ];
 
 export default function GlobalPresencePage() {
@@ -64,7 +64,7 @@ export default function GlobalPresencePage() {
           Our Global Presence
         </h1>
         <p className="mt-5 max-w-2xl text-base leading-8 text-white/80">
-          ASTF Trading operates across 5 global markets — connecting manufacturers with buyers through trusted trading networks and end-to-end logistics support.
+          ASTF TRADING operates across 5 global markets — connecting manufacturers with buyers through trusted trading networks and end-to-end logistics support.
         </p>
       </PageHero>
 
@@ -129,7 +129,7 @@ export default function GlobalPresencePage() {
 
       <CTASection
         title="Looking to Source Products in Your Market?"
-        description="Contact ASTF Trading for pricing, availability, and local certification support for your target market."
+        description="Contact ASTF TRADING for pricing, availability, and local certification support for your target market."
       />
     </>
   );

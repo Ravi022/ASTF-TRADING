@@ -19,7 +19,7 @@ export function IndustriesSection({ industries }) {
           <SectionHeader
             label="Markets Served"
             title="Industries We Supply"
-            subtitle="From infrastructure pipelines to sustainable agriculture — ASTF Trading serves diverse industries across global markets."
+            subtitle="From infrastructure pipelines to sustainable agriculture — ASTF TRADING serves diverse industries across global markets."
             centered
           />
         </Reveal>

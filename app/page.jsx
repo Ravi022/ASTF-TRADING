@@ -10,9 +10,9 @@ import { ProcessSection } from "@/sections/ProcessSection";
 import { Globe } from "lucide-react";
 
 export const metadata = {
-  title: "ASTF Trading | Global Industrial Products Supplier",
+  title: "ASTF TRADING | Global Industrial Products Supplier",
   description:
-    "ASTF Trading supplies Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, and Biochar to US, UK, Europe, MENA, and Southeast Asia.",
+    "ASTF TRADING supplies Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, and Woodchar to US, UK, Europe, MENA, and Southeast Asia.",
 };
 
 const marketFlags = [
@@ -29,7 +29,7 @@ const marketFlags = [
 export default function HomePage() {
   return (
     <>
-      <h1 className="sr-only">ASTF Trading — Global Industrial Products Supplier</h1>
+      <h1 className="sr-only">ASTF TRADING — Global Industrial Products Supplier</h1>
 
       {/* 1 · Hero */}
       <HeroSlider slides={heroSlides} />
@@ -41,14 +41,14 @@ export default function HomePage() {
             <SectionHeader
               label="Product Portfolio"
               title="Industrial & Sustainable Products for Global Markets"
-              subtitle="ASTF Trading supplies a diverse range of quality-assured industrial commodities and eco-friendly products to buyers across the US, UK, Europe, MENA, and Southeast Asia."
+              subtitle="ASTF TRADING supplies a diverse range of quality-assured industrial commodities and eco-friendly products to buyers across the US, UK, Europe, MENA, and Southeast Asia."
               centered
             />
           </Reveal>
           <div className="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
             {products.map((product, idx) => (
               <Reveal key={product.slug} delay={idx * 0.06} className="h-full">
-                <ProductCard product={product} />
+                <ProductCard product={product} compact />
               </Reveal>
             ))}
           </div>
@@ -68,9 +68,9 @@ export default function HomePage() {
                 Your Trusted Global Trading Partner
               </h2>
               <p className="mt-5 text-sm leading-8 text-brand-text-muted">
-                ASTF Trading is a globally connected industrial trading company with a mission to bridge
+                ASTF TRADING is a globally connected industrial trading company with a mission to bridge
                 quality manufacturers with buyers worldwide. We supply eight distinct product categories —
-                from Ductile Iron Pipes and Seamless Steel to Biochar and Woodpellets — with full logistics
+                from Ductile Iron Pipes and Seamless Steel to Woodchar and Woodpellets — with full logistics
                 support from order to delivery.
               </p>
               <p className="mt-4 text-sm leading-8 text-brand-text-muted">
@@ -114,7 +114,7 @@ export default function HomePage() {
       {/* 7 · CTA */}
       <CTASection
         title="Ready to Source Industrial Products Globally?"
-        description="Contact ASTF Trading for competitive pricing, product specifications, and shipping timelines to your market."
+        description="Contact ASTF TRADING for competitive pricing, product specifications, and shipping timelines to your market."
       />
     </>
   );

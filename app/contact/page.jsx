@@ -5,9 +5,9 @@ import { ContactForm } from "@/components/ContactForm";
 import { Mail, MapPin, Globe, Clock } from "lucide-react";
 
 export const metadata = {
-  title: "Contact ASTF Trading | Request a Quote",
+  title: "Contact ASTF TRADING | Request a Quote",
   description:
-    "Contact ASTF Trading to request a quote for Ductile Iron Pipes, DI Fittings, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, Biochar, and more.",
+    "Contact ASTF TRADING to request a quote for Ductile Iron Pipes, DI Fittings, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, Woodchar, and more.",
 };
 
 const contactDetails = [
@@ -54,7 +54,7 @@ export default function ContactPage() {
             <div>
               <SectionHeader
                 label="Contact Us"
-                title="Get in Touch with ASTF Trading"
+                title="Get in Touch with ASTF TRADING"
                 subtitle="Submit your product enquiry and our team will respond with pricing, availability, and technical details."
               />
               <div className="mt-8 space-y-5">
@@ -86,7 +86,7 @@ export default function ContactPage() {
                     "Stainless Steel Pipe",
                     "NBR Latex Gloves",
                     "Woodpellet",
-                    "Biochar",
+                    "Woodchar",
                   ].map((p) => (
                     <li key={p} className="text-xs text-brand-text-muted flex items-center gap-2">
                       <span className="h-1 w-1 rounded-full bg-brand-orange shrink-0" />

@@ -5,15 +5,15 @@ import { SectionHeader } from "@/components/SectionHeader";
 import { products } from "@/data/siteData";
 
 export const metadata = {
-  title: "Products | ASTF Trading — Industrial & Sustainable Supplies",
+  title: "Products | ASTF TRADING — Industrial & Sustainable Supplies",
   description:
-    "Browse ASTF Trading's full product range: Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, and Biochar.",
+    "Browse ASTF TRADING's full product range: Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, and Woodchar.",
 };
 
 export default function ProductsPage() {
   return (
     <>
-      <PageHero image="/pages-images/products-hero-bg-image.png" imageAlt="ASTF Trading industrial products portfolio">
+      <PageHero image="/pages-images/products-hero-bg-image.png" imageAlt="ASTF TRADING industrial products portfolio">
         <p className="font-condensed text-xs font-bold uppercase tracking-[0.22em] text-brand-orange">
           Our Products
         </p>
