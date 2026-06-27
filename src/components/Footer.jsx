@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MapPin, Phone, Mail, Globe } from "lucide-react";
+import { MapPin, Phone, Mail, Globe, Linkedin } from "lucide-react";
 import { products } from "@/data/siteData";
 
 const productLinks = products.map((product) => [
@@ -22,19 +22,15 @@ export function Footer() {
       <div className="section-shell py-16">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
           <div>
-            <Link href="/" className="flex items-center gap-3">
-              <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-orange font-display text-sm text-white">
-                A
-              </div>
-              <div className="flex flex-col">
-                <span className="font-display text-lg leading-none text-white">ASTF TRADING</span>
-                <span className="font-condensed text-[9px] font-bold uppercase tracking-[0.2em] text-brand-orange">
-                  Global Industrial Supplier
-                </span>
-              </div>
+            <Link href="/" className="flex items-center gap-2">
+              <img
+                src="/astf-logo.png"
+                alt="ASTF Metal Cast Solution"
+                className="h-12 w-auto object-contain rounded-md"
+              />
             </Link>
             <p className="mt-4 text-sm leading-7 text-white/85">
-              ASTF TRADING is a globally connected industrial trading company supplying pipes, fittings, manhole covers, gloves, woodchar, woodpellets, and more to buyers across US, UK, Europe, MENA, and Southeast Asia.
+              ASTF Metal Cast Solution is a specialist industrial trading and procurement company — sourcing pipes, fittings, valves, TMT bars, castings, manhole covers, woodchar, woodpellets, and more from certified manufacturers for buyers across US, UK, Europe, MENA, and Southeast Asia.
             </p>
             <div className="mt-4">
               <p className="font-condensed text-[10px] font-bold uppercase tracking-[0.14em] text-brand-orange mb-2">Markets Served</p>
@@ -80,20 +76,47 @@ export function Footer() {
             <ul className="mt-5 flex flex-col gap-4">
               <li className="flex items-start gap-2.5 text-sm text-white/85">
                 <MapPin size={14} className="mt-0.5 shrink-0 text-brand-orange" />
-                New Delhi, India
+                Near Ideal Center, Connaught Place, New Delhi 110001
               </li>
               <li className="flex items-center gap-2.5 text-sm text-white/85">
                 <Mail size={14} className="shrink-0 text-brand-orange" />
-                info@astftrading.com
+                <a href="mailto:enquiry@astfmetalcast.com" className="hover:text-brand-orange transition-colors">enquiry@astfmetalcast.com</a>
+              </li>
+              <li className="flex items-center gap-2.5 text-sm text-white/85">
+                <Phone size={14} className="shrink-0 text-brand-orange" />
+                <a href="tel:+919046140985" className="hover:text-brand-orange transition-colors">+91 90461 40985</a>
               </li>
             </ul>
+            <div className="mt-6">
+              <p className="font-condensed text-[10px] font-bold uppercase tracking-[0.14em] text-brand-orange mb-3">Follow Us</p>
+              <div className="flex items-center gap-3">
+                <a
+                  href="https://linkedin.com/company/astf-trading"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex h-8 w-8 items-center justify-center rounded-lg border border-white/15 bg-white/8 text-white/70 transition hover:border-brand-orange/50 hover:bg-brand-orange/15 hover:text-brand-orange"
+                  aria-label="LinkedIn"
+                >
+                  <Linkedin size={14} />
+                </a>
+                <a
+                  href="https://wa.me/919046140985"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex h-8 items-center gap-1.5 rounded-lg border border-white/15 bg-white/8 px-3 font-condensed text-[10px] font-bold uppercase tracking-[0.1em] text-white/70 transition hover:border-green-500/50 hover:bg-green-500/15 hover:text-green-400"
+                  aria-label="WhatsApp"
+                >
+                  WhatsApp
+                </a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
 
       <div className="border-t border-white/8 py-5">
         <div className="section-shell flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
-          <p className="text-xs text-white/70">© {year} ASTF TRADING. All rights reserved.</p>
+          <p className="text-xs text-white/70">© {year} ASTF Metal Cast Solution. All rights reserved.</p>
           <p className="text-xs text-white/70">
             Global Industrial & Sustainable Products Supplier
           </p>

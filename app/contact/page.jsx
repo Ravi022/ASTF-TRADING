@@ -2,24 +2,38 @@ import { PageHero } from "@/components/PageHero";
 import { Reveal } from "@/components/Reveal";
 import { SectionHeader } from "@/components/SectionHeader";
 import { ContactForm } from "@/components/ContactForm";
-import { Mail, MapPin, Globe, Clock } from "lucide-react";
+import { Mail, MapPin, Globe, Clock, Phone, Linkedin } from "lucide-react";
 
 export const metadata = {
-  title: "Contact ASTF TRADING | Request a Quote",
+  title: "Contact ASTF Metal Cast Solution | Request a Quote",
   description:
-    "Contact ASTF TRADING to request a quote for Ductile Iron Pipes, DI Fittings, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, Woodchar, and more.",
+    "Contact ASTF Metal Cast Solution to request a quote for Ductile Iron Pipes, DI Fittings, Manhole Covers, TMT Bars, Valves, Stainless Steel Pipes, Woodpellets, Woodchar, and more.",
 };
 
 const contactDetails = [
   {
     icon: MapPin,
     label: "Head Office",
-    value: "New Delhi, India",
+    value: "Near Ideal Center, Connaught Place, New Delhi 110001",
   },
   {
     icon: Mail,
     label: "Email",
-    value: "info@astftrading.com",
+    value: "enquiry@astfmetalcast.com",
+    href: "mailto:enquiry@astfmetalcast.com",
+  },
+  {
+    icon: Phone,
+    label: "Phone / WhatsApp",
+    value: "+91 90461 40985",
+    href: "tel:+919046140985",
+  },
+  {
+    icon: Linkedin,
+    label: "LinkedIn",
+    value: "linkedin.com/company/astf-trading",
+    href: "https://linkedin.com/company/astf-trading",
+    external: true,
   },
   {
     icon: Globe,
@@ -54,11 +68,11 @@ export default function ContactPage() {
             <div>
               <SectionHeader
                 label="Contact Us"
-                title="Get in Touch with ASTF TRADING"
+                title="Get in Touch with ASTF Metal Cast Solution"
                 subtitle="Submit your product enquiry and our team will respond with pricing, availability, and technical details."
               />
               <div className="mt-8 space-y-5">
-                {contactDetails.map(({ icon: Icon, label, value }) => (
+                {contactDetails.map(({ icon: Icon, label, value, href, external }) => (
                   <div key={label} className="flex items-start gap-3">
                     <span className="mt-0.5 inline-flex shrink-0 rounded-lg border border-brand-orange/20 bg-brand-orange/8 p-2 text-brand-orange">
                       <Icon size={16} />
@@ -67,7 +81,18 @@ export default function ContactPage() {
                       <p className="font-condensed text-[10px] font-bold uppercase tracking-[0.14em] text-brand-text-muted">
                         {label}
                       </p>
-                      <p className="mt-0.5 text-sm text-brand-dark">{value}</p>
+                      {href ? (
+                        <a
+                          href={href}
+                          target={external ? "_blank" : undefined}
+                          rel={external ? "noopener noreferrer" : undefined}
+                          className="mt-0.5 text-sm text-brand-dark hover:text-brand-orange transition-colors"
+                        >
+                          {value}
+                        </a>
+                      ) : (
+                        <p className="mt-0.5 text-sm text-brand-dark">{value}</p>
+                      )}
                     </div>
                   </div>
                 ))}
@@ -81,10 +106,11 @@ export default function ContactPage() {
                   {[
                     "Ductile Iron Pipe",
                     "DI Fittings",
-                    "Manhole Cover / Municipal Casting",
-                    "Seamless Pipe",
+                    "Manhole Cover",
                     "Stainless Steel Pipe",
-                    "NBR Latex Gloves",
+                    "TMT Bar",
+                    "Valves",
+
                     "Woodpellet",
                     "Woodchar",
                   ].map((p) => (

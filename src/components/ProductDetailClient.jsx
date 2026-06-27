@@ -155,7 +155,7 @@ export function ProductDetailClient({ productSlug }) {
             <span className="text-brand-silver/70">{product.name}</span>
           </nav>
           <p className="font-condensed text-xs font-bold uppercase tracking-[0.22em] text-brand-orange">
-            ASTF TRADING
+            ASTF Metal Cast Solution
           </p>
           <h1 className="font-display mt-4 text-4xl leading-tight text-white md:text-6xl">{productSeo.h1}</h1>
           <p className="mt-5 max-w-2xl text-base leading-8 text-brand-text-light/80">{product.overview}</p>
@@ -279,7 +279,7 @@ export function ProductDetailClient({ productSlug }) {
 
       <CTASection
         title={`Request a Quote for ${product.name}`}
-        description="Contact ASTF TRADING for pricing, specifications, and delivery timelines for your target market."
+        description="Contact ASTF Metal Cast Solution for pricing, specifications, and delivery timelines for your target market."
       />
 
       {lightboxOpen && (

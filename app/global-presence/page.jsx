@@ -3,11 +3,12 @@ import { Reveal } from "@/components/Reveal";
 import { SectionHeader } from "@/components/SectionHeader";
 import { CTASection } from "@/components/CTASection";
 import { MapPin, Globe } from "lucide-react";
+import { GlobalMap } from "@/components/GlobalMap";
 
 export const metadata = {
-  title: "Global Presence | ASTF TRADING",
+  title: "Global Presence | ASTF Metal Cast Solution",
   description:
-    "ASTF TRADING operates across US, UK, Europe, MENA, and Southeast Asia — supplying industrial products with reliable logistics and local market expertise.",
+    "ASTF Metal Cast Solution operates across US, UK, Europe, MENA, and Southeast Asia — supplying industrial products with reliable logistics and local market expertise.",
 };
 
 const markets = [
@@ -42,15 +43,15 @@ const markets = [
   },
   {
     region: "🇲🇾 Malaysia",
-    description: "Reliable supply of DI pipes, seamless steel, and sustainable products to Malaysian buyers.",
+    description: "Reliable supply of DI pipes, stainless steel, and sustainable products to Malaysian buyers.",
   },
 ];
 
 const productsByMarket = [
-  { market: "US & Canada", products: "DI Pipes (AWWA C151), DI Fittings (AWWA C153), Manhole Covers (ASTM), Seamless Pipe (API 5L), SS Pipe, NBR Gloves, Woodchar, Woodpellet" },
-  { market: "UK & Europe", products: "DI Pipes (EN 545/ISO 2531), DI Fittings (EN 545), Manhole Covers (EN 124), SS Pipe (EN 10217), Woodchar (EBC), Woodpellet, NBR Gloves (EN 374/455)" },
-  { market: "MENA", products: "DI Pipes, DI Fittings, Seamless Pipe, Manhole Covers, Stainless Steel Pipe, NBR Gloves" },
-  { market: "SEA (Thailand, Vietnam, Indonesia, Malaysia)", products: "DI Pipes, DI Fittings, Seamless Pipe, SS Pipe, Manhole Covers, NBR Gloves, Woodchar, Woodpellet" },
+  { market: "US & Canada", products: "DI Pipes (AWWA C151), DI Fittings (AWWA C153), Manhole Covers (ASTM), SS Pipe, TMT Bar, Valves, Woodchar, Woodpellet" },
+  { market: "UK & Europe", products: "DI Pipes (EN 545/ISO 2531), DI Fittings (EN 545), Manhole Covers (EN 124), SS Pipe (EN 10217), TMT Bar (BS 4449), Valves (EN 1074), Woodchar (EBC), Woodpellet" },
+  { market: "MENA", products: "DI Pipes, DI Fittings, Manhole Covers, Stainless Steel Pipe, TMT Bar, Valves" },
+  { market: "SEA (Thailand, Vietnam, Indonesia, Malaysia)", products: "DI Pipes, DI Fittings, SS Pipe, Manhole Covers, TMT Bar, Valves, Woodchar, Woodpellet" },
 ];
 
 export default function GlobalPresencePage() {
@@ -64,9 +65,38 @@ export default function GlobalPresencePage() {
           Our Global Presence
         </h1>
         <p className="mt-5 max-w-2xl text-base leading-8 text-white/80">
-          ASTF TRADING operates across 5 global markets — connecting manufacturers with buyers through trusted trading networks and end-to-end logistics support.
+          ASTF Metal Cast Solution procures and supplies industrial products across 5 global markets — partnering with certified manufacturers in India and Asia to deliver quality materials to buyers worldwide.
         </p>
       </PageHero>
+
+      {/* World map visual */}
+      <section className="bg-brand-dark py-16 overflow-hidden">
+        <div className="section-shell">
+          <Reveal>
+            <p className="font-condensed text-center text-xs font-bold uppercase tracking-[0.2em] text-brand-orange mb-3">
+              Coverage Map
+            </p>
+            <h2 className="font-display text-center text-2xl text-white mb-10 md:text-3xl">
+              Where We Operate
+            </h2>
+          </Reveal>
+          <Reveal delay={0.08}>
+            <div className="mx-auto max-w-5xl rounded-2xl overflow-hidden shadow-2xl">
+              <GlobalMap />
+            </div>
+            <div className="mt-4 flex items-center justify-center gap-6">
+              <span className="flex items-center gap-2 text-xs text-slate-400">
+                <span className="inline-block h-3 w-3 rounded-full bg-[#FBBF24]" />
+                HQ — New Delhi, India
+              </span>
+              <span className="flex items-center gap-2 text-xs text-slate-400">
+                <span className="inline-block h-3 w-3 rounded-full bg-[#2563EB]" />
+                Active Markets
+              </span>
+            </div>
+          </Reveal>
+        </div>
+      </section>
 
       {/* Markets */}
       <section className="bg-brand-light py-24">
@@ -129,7 +159,7 @@ export default function GlobalPresencePage() {
 
       <CTASection
         title="Looking to Source Products in Your Market?"
-        description="Contact ASTF TRADING for pricing, availability, and local certification support for your target market."
+        description="Contact ASTF Metal Cast Solution for pricing, availability, and local certification support for your target market."
       />
     </>
   );

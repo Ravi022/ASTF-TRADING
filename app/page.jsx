@@ -10,9 +10,9 @@ import { ProcessSection } from "@/sections/ProcessSection";
 import { Globe } from "lucide-react";
 
 export const metadata = {
-  title: "ASTF TRADING | Global Industrial Products Supplier",
+  title: "ASTF Metal Cast Solution | Global Industrial Products Supplier",
   description:
-    "ASTF TRADING supplies Ductile Iron Pipes, DI Fittings, Manhole Covers, Seamless Pipes, Stainless Steel Pipes, NBR Latex Gloves, Woodpellets, and Woodchar to US, UK, Europe, MENA, and Southeast Asia.",
+    "ASTF Metal Cast Solution supplies Ductile Iron Pipes, DI Fittings, Manhole Covers, Stainless Steel Pipes, TMT Bars, Valves, Woodpellets, and Woodchar to US, UK, Europe, MENA, and Southeast Asia.",
 };
 
 const marketFlags = [
@@ -29,7 +29,7 @@ const marketFlags = [
 export default function HomePage() {
   return (
     <>
-      <h1 className="sr-only">ASTF TRADING — Global Industrial Products Supplier</h1>
+      <h1 className="sr-only">ASTF Metal Cast Solution — Global Industrial Products Supplier</h1>
 
       {/* 1 · Hero */}
       <HeroSlider slides={heroSlides} />
@@ -41,7 +41,7 @@ export default function HomePage() {
             <SectionHeader
               label="Product Portfolio"
               title="Industrial & Sustainable Products for Global Markets"
-              subtitle="ASTF TRADING supplies a diverse range of quality-assured industrial commodities and eco-friendly products to buyers across the US, UK, Europe, MENA, and Southeast Asia."
+              subtitle="We procure and supply quality-assured industrial products sourced from certified manufacturers — delivered to buyers across the US, UK, Europe, MENA, and Southeast Asia."
               centered
             />
           </Reveal>
@@ -62,20 +62,19 @@ export default function HomePage() {
             <div>
               <div className="h-[3px] w-12 rounded-full bg-brand-orange mb-3" />
               <p className="font-condensed text-xs font-bold uppercase tracking-[0.22em] text-brand-orange">
-                About ASTF Trading
+                About ASTF Metal Cast Solution
               </p>
               <h2 className="font-display mt-4 text-3xl leading-snug text-brand-dark md:text-5xl">
-                Your Trusted Global Trading Partner
+                We Trade & Procure. You Receive Quality.
               </h2>
               <p className="mt-5 text-sm leading-8 text-brand-text-muted">
-                ASTF TRADING is a globally connected industrial trading company with a mission to bridge
-                quality manufacturers with buyers worldwide. We supply eight distinct product categories —
-                from Ductile Iron Pipes and Seamless Steel to Woodchar and Woodpellets — with full logistics
-                support from order to delivery.
+                ASTF Metal Cast Solution is a specialist industrial trading and procurement company. We don't manufacture —
+                we source the right products from certified manufacturers, negotiate competitive pricing, and manage
+                the full supply chain so your materials arrive on time and to specification.
               </p>
               <p className="mt-4 text-sm leading-8 text-brand-text-muted">
-                We operate across the US, UK, Europe, Middle East & North Africa, and Southeast Asia,
-                offering competitive pricing, verified quality, and end-to-end trade support.
+                From Ductile Iron Pipes and TMT Bars to Valves, Manhole Covers, and Sustainable Products — we cover eight
+                product categories across the US, UK, Europe, MENA, and Southeast Asia.
               </p>
             </div>
           </Reveal>
@@ -114,7 +113,7 @@ export default function HomePage() {
       {/* 7 · CTA */}
       <CTASection
         title="Ready to Source Industrial Products Globally?"
-        description="Contact ASTF TRADING for competitive pricing, product specifications, and shipping timelines to your market."
+        description="Contact ASTF Metal Cast Solution for competitive pricing, product specifications, and shipping timelines to your market."
       />
     </>
   );

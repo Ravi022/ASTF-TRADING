@@ -6,17 +6,17 @@ import { timelineItems } from "@/data/siteData";
 import { CheckCircle } from "lucide-react";
 
 export const metadata = {
-  title: "About ASTF Trading | Global Industrial Trader",
+  title: "About ASTF Metal Cast Solution | Global Industrial Supplier",
   description:
-    "Learn About ASTF Trading — a globally connected industrial trading company supplying pipes, fittings, manhole covers, gloves, woodchar, and more to markets worldwide.",
+    "Learn about ASTF Metal Cast Solution — a globally connected industrial trading company supplying pipes, fittings, manhole covers, TMT bars, valves, castings, woodchar, and more to markets worldwide.",
 };
 
 const values = [
-  { title: "Quality Assurance", text: "All products sourced from certified manufacturers meeting ISO, ASTM, EN, and NSF international standards." },
+  { title: "Certified Sourcing", text: "Every product we procure comes from certified manufacturers meeting ISO, ASTM, EN, and NSF international standards." },
   { title: "Market Expertise", text: "Deep knowledge of US, UK, European, MENA, and Southeast Asian regulatory and procurement requirements." },
-  { title: "Reliable Logistics", text: "End-to-end trade support including export documentation, customs clearance, and last-mile delivery." },
-  { title: "Competitive Pricing", text: "Long-term manufacturer relationships enabling us to offer competitive FOB and CIF pricing to global buyers." },
-  { title: "Sustainable Focus", text: "Actively expanding our green product portfolio with Woodchar and Woodpellet for ESG-conscious supply chains." },
+  { title: "End-to-End Trade Support", text: "We handle export documentation, customs clearance, freight coordination, and last-mile logistics for every order." },
+  { title: "Competitive Pricing", text: "Long-term relationships with manufacturers across India and Asia allow us to offer competitive FOB and CIF pricing." },
+  { title: "Sustainable Procurement", text: "Actively expanding our green product portfolio with Woodchar and Woodpellet for ESG-conscious supply chains." },
   { title: "Responsive Service", text: "Dedicated account managers with fast turnaround on RFQs, technical queries, and order updates." },
 ];
 
@@ -28,10 +28,10 @@ export default function AboutPage() {
           About Us
         </p>
         <h1 className="font-display mt-4 max-w-3xl text-4xl leading-tight text-white md:text-6xl">
-          About ASTF Trading
+          About ASTF Metal Cast Solution
         </h1>
         <p className="mt-5 max-w-2xl text-base leading-8 text-white/80">
-          A globally connected industrial trading company bridging quality manufacturers with buyers across five continents.
+          A globally connected industrial trading and procurement company — sourcing quality products from certified manufacturers and delivering them to buyers across five continents.
         </p>
       </PageHero>
 
@@ -41,31 +41,47 @@ export default function AboutPage() {
           <Reveal>
             <div>
               <SectionHeader
-                label="Our Mission"
-                title="Connecting Global Supply with Global Demand"
+                label="Who We Are"
+                title="Your Industrial Procurement & Trading Partner"
               />
               <p className="mt-6 text-sm leading-8 text-brand-text-muted">
-                ASTF TRADING was founded with a clear mission: to make quality industrial products accessible to buyers across the world, regardless of geography or market complexity. We source, trade, and deliver eight categories of industrial and sustainable products — from Ductile Iron Pipes and Seamless Steel to Woodchar and Woodpellets.
+                ASTF Metal Cast Solution is a specialist industrial trading and procurement company. We don't manufacture — we do something equally vital: we identify the right certified manufacturers, negotiate competitive pricing, and manage the entire supply chain to deliver quality industrial products reliably to buyers worldwide.
               </p>
               <p className="mt-4 text-sm leading-8 text-brand-text-muted">
-                Operating across the United States, United Kingdom, Europe, Middle East & North Africa, and Southeast Asia (Thailand, Vietnam, Indonesia, Malaysia), we combine product expertise with global trade knowledge to simplify procurement for our clients.
+                Our product portfolio spans eight categories — from Ductile Iron Pipes, TMT Bars, and Valves to Stainless Steel Pipes, Manhole Covers, DI Fittings, Woodchar, and Woodpellets. We operate across the United States, United Kingdom, Europe, Middle East & North Africa, and Southeast Asia (Thailand, Vietnam, Indonesia, Malaysia).
               </p>
+              <div className="mt-8 grid gap-3 sm:grid-cols-2">
+                {values.map((v) => (
+                  <div
+                    key={v.title}
+                    className="rounded-xl border border-blue-100 bg-white p-4 transition hover:border-blue-200 hover:shadow-sm"
+                  >
+                    <CheckCircle size={15} className="text-brand-orange mb-2" />
+                    <h3 className="font-condensed text-xs font-bold uppercase tracking-[0.08em] text-brand-dark">
+                      {v.title}
+                    </h3>
+                    <p className="mt-1 text-xs leading-5 text-brand-text-muted">{v.text}</p>
+                  </div>
+                ))}
+              </div>
             </div>
           </Reveal>
           <Reveal delay={0.08}>
-            <div className="grid gap-3 sm:grid-cols-2">
-              {values.map((v, idx) => (
-                <div
-                  key={v.title}
-                  className="rounded-xl border border-brand-dark/10 bg-brand-mid p-5 transition hover:border-brand-orange/30"
-                >
-                  <CheckCircle size={16} className="text-brand-orange mb-2" />
-                  <h3 className="font-condensed text-xs font-bold uppercase tracking-[0.08em] text-brand-dark">
-                    {v.title}
-                  </h3>
-                  <p className="mt-1.5 text-xs leading-6 text-brand-text-muted">{v.text}</p>
-                </div>
-              ))}
+            <div className="relative overflow-hidden rounded-2xl shadow-xl">
+              <img
+                src="/pages-images/about.png"
+                alt="ASTF Metal Cast Solution operations"
+                className="h-full w-full object-cover"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/40 to-transparent" />
+              <div className="absolute bottom-6 left-6 right-6">
+                <p className="font-condensed text-xs font-bold uppercase tracking-[0.15em] text-white/80">
+                  ASTF Metal Cast Solution
+                </p>
+                <p className="mt-1 font-display text-xl text-white">
+                  Metal Cast Solution
+                </p>
+              </div>
             </div>
           </Reveal>
         </div>
@@ -77,7 +93,7 @@ export default function AboutPage() {
           <Reveal>
             <SectionHeader
               label="Our Journey"
-              title="ASTF TRADING Milestones"
+              title="ASTF Metal Cast Solution Milestones"
               centered
             />
           </Reveal>
@@ -147,7 +163,7 @@ export default function AboutPage() {
       </section>
 
       <CTASection
-        title="Partner with ASTF TRADING"
+        title="Partner with ASTF Metal Cast Solution"
         description="Contact us to discuss your product requirements, market needs, and how we can support your procurement goals."
       />
     </>

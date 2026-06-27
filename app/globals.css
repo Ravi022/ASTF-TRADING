@@ -3,22 +3,22 @@
 /* ─── Design Tokens ──────────────────────────────────────── */
 @theme {
   /* Dark palette */
-  --color-brand-dark: #0F1115;
-  --color-brand-card: #1C2028;
+  --color-brand-dark: #0F172A;
+  --color-brand-card: #1E3A5F;
 
   /* Light palette */
-  --color-brand-light: #F5F3EE;
-  --color-brand-mid: #ECEAE5;
+  --color-brand-light: #F0F6FF;
+  --color-brand-mid: #E1EFFE;
 
-  /* Accent */
-  --color-brand-orange: #FF6B00;
-  --color-brand-orange-dark: #D95F00;
-  --color-brand-silver: #B8BDC7;
+  /* Accent — blue */
+  --color-brand-orange: #2563EB;
+  --color-brand-orange-dark: #1D4ED8;
+  --color-brand-silver: #CBD5E1;
 
   /* Text */
-  --color-brand-text-light: #F0F2F5;
-  --color-brand-text-body: #3A3A3A;
-  --color-brand-text-muted: #7A7A7A;
+  --color-brand-text-light: #F1F5F9;
+  --color-brand-text-body: #1E293B;
+  --color-brand-text-muted: #64748B;
 }
 
 /* ─── Lenis smooth scroll ────────────────────────────────── */
@@ -128,7 +128,7 @@ html.lenis body {
   }
 
   .orange-glow:hover {
-    box-shadow: 0 8px 28px rgba(255, 107, 0, 0.42);
+    box-shadow: 0 8px 28px rgba(37, 99, 235, 0.38);
     transform: translateY(-2px);
   }
 }

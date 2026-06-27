@@ -57,10 +57,10 @@ export function ContactForm() {
           <option value="">Product of Interest (Optional)</option>
           <option value="ductile-iron-pipe">Ductile Iron Pipe</option>
           <option value="di-fittings">DI Fittings</option>
-          <option value="manhole-cover">Manhole Cover / Municipal Casting</option>
-          <option value="seamless-pipe">Seamless Pipe</option>
+          <option value="manhole-cover">Manhole Cover</option>
           <option value="stainless-steel-pipe">Stainless Steel Pipe</option>
-          <option value="nbr-latex-gloves">NBR Latex Gloves</option>
+          <option value="tmt-bar">TMT Bar</option>
+          <option value="valves">Valves</option>
           <option value="woodpellet">Woodpellet</option>
           <option value="woodchar">Woodchar</option>
           <option value="other">Other / Multiple Products</option>

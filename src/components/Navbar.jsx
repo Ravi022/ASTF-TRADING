@@ -90,11 +90,13 @@ export function Navbar() {
     >
       <div className="section-shell flex h-16 items-center gap-4">
         <Link href="/" className="flex shrink-0 items-center gap-3">
-          <div className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-orange font-display text-sm text-white">
-            A
-          </div>
+          <img
+            src="/astf-logo.png"
+            alt="ASTF Metal Cast Solution"
+            className="h-12 w-auto object-contain rounded-md"
+          />
           <div className="hidden flex-col sm:flex">
-            <span className="font-display text-lg leading-none text-white">ASTF TRADING</span>
+            <span className="font-display text-base leading-tight text-white">ASTF Metal Cast Solution</span>
             <span className="font-condensed text-[9px] font-bold uppercase tracking-[0.2em] text-brand-orange">
               Global Industrial Supplier
             </span>

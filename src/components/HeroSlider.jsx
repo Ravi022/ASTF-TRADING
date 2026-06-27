@@ -42,22 +42,29 @@ export function HeroSlider({ slides }) {
       className="relative overflow-hidden bg-brand-dark"
       onMouseMove={onMouseMove}
     >
-      {/* Background gradient pattern */}
-      <div className="absolute inset-0 bg-gradient-to-br from-brand-dark via-[#1a1f2e] to-[#0d1117]" />
-      <div
-        className="absolute inset-0 opacity-[0.04]"
-        style={{
-          backgroundImage:
-            "radial-gradient(circle, rgba(255,107,0,0.6) 1px, transparent 1px)",
-          backgroundSize: "32px 32px",
-        }}
-      />
-      <div
-        className="absolute inset-0"
-        style={{
-          background: `radial-gradient(ellipse 70% 60% at 70% 40%, rgba(255,107,0,0.06) 0%, transparent 70%)`,
-        }}
-      />
+      {/* Background image per slide */}
+      <AnimatePresence>
+        {slide.image && (
+          <motion.div
+            key={`bg-${current}`}
+            initial={{ opacity: 0, scale: 1.04 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 1.2, ease: "easeOut" }}
+            className="absolute inset-0"
+          >
+            <img
+              src={slide.image}
+              alt=""
+              aria-hidden="true"
+              className="h-full w-full object-cover"
+            />
+          </motion.div>
+        )}
+      </AnimatePresence>
+      {/* Dark overlay */}
+      <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/85 via-brand-dark/60 to-brand-dark/20" />
+      <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/50 via-transparent to-brand-dark/30" />
 
       {/* Mouse radial glow */}
       <div

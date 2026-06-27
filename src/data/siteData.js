@@ -1,11 +1,12 @@
 export const heroSlides = [
   {
-    tag: "ASTF TRADING — Global Industrial Supplies",
-    title: "Premium Industrial Products for Global Markets",
+    tag: "ASTF Metal Cast Solution — Global Industrial Trading",
+    title: "Your Trusted Industrial Procurement Partner",
     subtitle:
-      "Connecting manufacturers and buyers across US, UK, Europe, MENA and Southeast Asia with quality-assured industrial commodities.",
+      "We source, procure, and supply quality industrial products from certified manufacturers to buyers across US, UK, Europe, MENA, and Southeast Asia.",
     cta: "Explore Products",
     ctaTo: "/products",
+    image: "/images/di-pipe/Photo_1_Hero.png",
   },
   {
     tag: "Ductile Iron Pipe & Fittings",
@@ -14,30 +15,25 @@ export const heroSlides = [
       "High-strength DI pipes and precision fittings for water, wastewater, and municipal infrastructure projects worldwide.",
     cta: "View DI Pipe Products",
     ctaTo: "/products/ductile-iron-pipe",
+    image: "/images/di-pipe/di-pipe-hero.png",
   },
   {
-    tag: "Seamless & Stainless Steel Pipe",
-    title: "Seamless & Stainless Steel Pipes",
-    subtitle:
-      "Industrial-grade seamless and stainless steel pipes for oil & gas, chemical, and process industries globally.",
-    cta: "Explore Steel Pipes",
-    ctaTo: "/products/seamless-pipe",
-  },
-  {
-    tag: "Manhole Covers & Municipal Castings",
+    tag: "Manhole Covers",
     title: "Engineered Access Solutions for Urban Infrastructure",
     subtitle:
-      "High-load manhole covers and municipal castings for road, highway, and utilities infrastructure projects.",
-    cta: "View Municipal Castings",
+      "High-load manhole covers for road, highway, and utilities infrastructure projects.",
+    cta: "View Manhole Covers",
     ctaTo: "/products/manhole-cover",
+    image: "/images/di-manhole-covers/1.png",
   },
   {
     tag: "Woodchar · Woodpellet · Sustainable Products",
     title: "Sustainable & Eco Products",
     subtitle:
-      "Innovative green products including Woodchar soil enhancer, Woodpellet biomass fuel, and NBR Latex Gloves.",
+      "Innovative green products including Woodchar soil enhancer and Woodpellet biomass fuel for sustainable supply chains.",
     cta: "Discover Eco Products",
     ctaTo: "/products/woodchar",
+    image: "/images/woodpellet/hero-image-1.png",
   },
 ];
 
@@ -54,18 +50,18 @@ export const products = [
   {
     slug: "ductile-iron-pipe",
     name: "Ductile Iron Pipe",
-    tagline: "High-strength centrifugal cast DI pipes for water & wastewater",
+    tagline: "Sourcing premium DI pipes for water & wastewater infrastructure",
     overview:
-      "Premium ductile iron pipes manufactured using centrifugal casting technology for exceptional strength, corrosion resistance, and hydraulic efficiency. Ideal for potable water, wastewater, and municipal infrastructure projects across global markets.",
+      "We procure and supply premium ductile iron pipes from certified manufacturers — offering exceptional strength, corrosion resistance, and hydraulic efficiency. Ideal for potable water, wastewater, and municipal infrastructure projects across global markets.",
     image: "/images/di-pipe/Photo_1_Hero.png",
-    overviewImage: "/images/di-pipe/rashmi-di-pipe-hero-image.png",
+    overviewImage: "/images/di-pipe/di-pipe-hero.png",
     imageAlt: "Ductile iron pipes for water transmission and distribution infrastructure",
     gallery: [
-      { src: "/images/di-pipe/rashmi-di-pipe-image-1.png", alt: "Centrifugally cast ductile iron pipe for potable water transmission" },
-      { src: "/images/di-pipe/rashmi-di-pipe-image-2.png", alt: "High-strength DI pipe with corrosion-resistant lining" },
-      { src: "/images/di-pipe/rashmi-di-pipe-image-3.png", alt: "Blue coated ductile iron pipe for municipal infrastructure" },
-      { src: "/images/di-pipe/rashmi-di-pipe-image-4.png", alt: "Ductile iron water supply pipe for municipal projects" },
-      { src: "/images/di-pipe/rashmi-di-pipe-image-5.png", alt: "DI pipe for underground water distribution networks" },
+      { src: "/images/di-pipe/di-pipe-1.png", alt: "Centrifugally cast ductile iron pipe for potable water transmission" },
+      { src: "/images/di-pipe/di-pipe-2.png", alt: "High-strength DI pipe with corrosion-resistant lining" },
+      { src: "/images/di-pipe/di-pipe-3.png", alt: "Blue coated ductile iron pipe for municipal infrastructure" },
+      { src: "/images/di-pipe/di-pipe-4.png", alt: "Ductile iron water supply pipe for municipal projects" },
+      { src: "/images/di-pipe/di-pipe-5.png", alt: "DI pipe for underground water distribution networks" },
     ],
     specifications_table: [
       ["Material", "Ductile Iron (GGG-50 / Grade 65-45-12)"],
@@ -104,22 +100,22 @@ export const products = [
   {
     slug: "di-fittings",
     name: "DI Fittings",
-    tagline: "Precision fittings for leak-proof, long-lasting pipeline systems",
+    tagline: "Trading precision DI fittings for reliable pipeline systems",
     overview:
-      "A comprehensive range of ductile iron fittings engineered for superior sealing and long-term reliability. Available in mechanical joint, push-on, and flanged types for all pipeline configurations.",
+      "We source and supply a comprehensive range of ductile iron fittings from certified manufacturers — available in mechanical joint, push-on, and flanged types for all pipeline configurations with superior sealing and long-term reliability.",
     image: "/images/di-fittings/hero.png",
-    overviewImage: "/images/di-fittings/rashmi-fittings-hero-compact-mechanical-joint-tee.png",
+    overviewImage: "/images/di-fittings/fittings-hero-tee.png",
     imageAlt: "Ductile iron fittings for water and wastewater pipeline systems",
     gallery: [
       { src: "/images/di-fittings/hero.png", alt: "Ductile iron fittings range for pipeline systems" },
-      { src: "/images/di-fittings/rashmi-fittings-hero-compact-mechanical-joint-tee.png", alt: "DI compact mechanical joint tee fitting" },
-      { src: "/images/di-fittings/rashmi-fittings-bend-1-25-deg.png", alt: "DI bend 11.25 degree fitting" },
-      { src: "/images/di-fittings/rashmi-fittings-bend-22-5-deg.png", alt: "DI bend 22.5 degree fitting" },
-      { src: "/images/di-fittings/rashmi-fittings-bend-45-deg.png", alt: "DI bend 45 degree fitting" },
-      { src: "/images/di-fittings/rashmi-fittings-bend-90-deg.png", alt: "DI bend 90 degree fitting" },
-      { src: "/images/di-fittings/rashmi-fittings-reducer.png", alt: "DI reducer fitting" },
-      { src: "/images/di-fittings/rashmi-fittings-large-end-bell.png", alt: "DI large end bell fitting" },
-      { src: "/images/di-fittings/rashmi-fittings-long-sleeve.png", alt: "DI long sleeve fitting" },
+      { src: "/images/di-fittings/fittings-hero-tee.png", alt: "DI compact mechanical joint tee fitting" },
+      { src: "/images/di-fittings/fittings-bend-11-25deg.png", alt: "DI bend 11.25 degree fitting" },
+      { src: "/images/di-fittings/fittings-bend-22-5deg.png", alt: "DI bend 22.5 degree fitting" },
+      { src: "/images/di-fittings/fittings-bend-45deg.png", alt: "DI bend 45 degree fitting" },
+      { src: "/images/di-fittings/fittings-bend-90deg.png", alt: "DI bend 90 degree fitting" },
+      { src: "/images/di-fittings/fittings-reducer.png", alt: "DI reducer fitting" },
+      { src: "/images/di-fittings/fittings-large-end-bell.png", alt: "DI large end bell fitting" },
+      { src: "/images/di-fittings/fittings-long-sleeve.png", alt: "DI long sleeve fitting" },
     ],
     specifications_table: [
       ["Diameter Range", "DN 80 – DN 1200"],
@@ -157,18 +153,19 @@ export const products = [
   /************ Manhole Cover ******************/
   {
     slug: "manhole-cover",
-    name: "Manhole Cover / Municipal Casting",
-    tagline: "Heavy-duty access solutions for roads, highways & utilities",
+    name: "Manhole Cover",
+    tagline: "Procuring heavy-duty manhole covers for roads, highways & utilities",
     overview:
-      "High-performance manhole covers and municipal castings engineered for urban and industrial infrastructure. Available from light to extra heavy-duty load classes, meeting international standards for safety and durability.",
-    image: "/images/di-manhole-covers/hero-image.png",
-    overviewImage: "/images/di-manhole-covers/rashmi-solid-casting -iron-circular-cover.png",
-    imageAlt: "Heavy-duty manhole covers and municipal castings for urban infrastructure",
+      "We trade and supply high-performance manhole covers sourced from certified foundries — available from light to extra heavy-duty load classes, meeting international standards for safety and durability.",
+    image: "/images/di-manhole-covers/1.png",
+    overviewImage: "/images/di-manhole-covers/2.png",
+    imageAlt: "Heavy-duty manhole covers for urban infrastructure",
     gallery: [
-      { src: "/images/di-manhole-covers/rashmi-surface-box-image.png", alt: "Heavy-duty municipal cover for roads and urban infrastructure" },
-      { src: "/images/di-manhole-covers/rashmi-casting-iron-grate.png", alt: "Ductile iron drainage grating for stormwater management" },
-      { src: "/images/di-manhole-covers/rashmi-casting-iron-grate-2-image.png", alt: "Heavy-duty municipal grating for road and pavement drainage" },
-      { src: "/images/di-manhole-covers/rashmi-solid-casting -iron-circular-cover.png", alt: "Solid cast iron circular manhole cover" },
+      { src: "/images/di-manhole-covers/2.png", alt: "Solid cast iron circular manhole cover" },
+      { src: "/images/di-manhole-covers/3.png", alt: "Heavy-duty municipal cover for roads and urban infrastructure" },
+      { src: "/images/di-manhole-covers/4.png", alt: "Ductile iron drainage grating for stormwater management" },
+      { src: "/images/di-manhole-covers/5.png", alt: "Heavy-duty municipal grating for road and pavement drainage" },
+      { src: "/images/di-manhole-covers/6.png", alt: "Cast iron manhole frame and cover for utility access" },
     ],
     specifications_table: [
       ["Material", "Ductile Iron / Grey Cast Iron"],
@@ -203,60 +200,13 @@ export const products = [
     ],
   },
 
-  /************ Seamless Pipe ******************/
-  {
-    slug: "seamless-pipe",
-    name: "Seamless Pipe",
-    tagline: "High-pressure seamless steel pipes for critical industrial applications",
-    overview:
-      "Industrial-grade seamless steel pipes manufactured without a weld seam for superior strength and reliability under high pressure. Widely used in oil & gas, petrochemical, power generation, and process industries.",
-    image: "/images/seamless-pipe/seamless-1.png",
-    overviewImage: "/images/seamless-pipe/seamless-2.png",
-    imageAlt: "Seamless steel pipes for oil, gas and industrial applications",
-    gallery: [
-      { src: "/images/seamless-pipe/seamless-1.png", alt: "Seamless steel pipe for high-pressure oil and gas applications" },
-      { src: "/images/seamless-pipe/seamless-2.png", alt: "Industrial seamless steel pipe for petrochemical and process industries" },
-    ],
-    specifications_table: [
-      ["Material", "Carbon Steel / Alloy Steel"],
-      ["Outer Diameter", "1/8\" – 24\" (10 mm – 610 mm)"],
-      ["Wall Thickness", "SCH 10 – SCH 160 / XXS"],
-      ["Length", "Fixed (6 m / 12 m) or Random"],
-      ["Surface Treatment", "Black / Oiled / Galvanised / PE Coated"],
-    ],
-    standards_table: [
-      ["US Standard", "ASTM A106 Gr. A/B/C / API 5L"],
-      ["European Standard", "EN 10210 / DIN 2448"],
-      ["Pressure Vessel", "ASTM A333 / ASTM A335"],
-      ["High Temperature", "ASTM A335 P11 / P22 / P91"],
-    ],
-    applications: [
-      {
-        title: "Oil & Gas Pipelines",
-        content: "High-pressure fluid and gas transmission in upstream, midstream, and downstream sectors.",
-      },
-      {
-        title: "Petrochemical & Refinery",
-        content: "High-temperature and corrosion-resistant piping for refineries and chemical plants.",
-      },
-      {
-        title: "Power Generation",
-        content: "Boiler tubes, superheater tubes, and steam piping for power plants.",
-      },
-      {
-        title: "Mechanical & Structural",
-        content: "Precision mechanical tubing for structural and engineering applications.",
-      },
-    ],
-  },
-
   /************ Stainless Steel Pipe ******************/
   {
     slug: "stainless-steel-pipe",
     name: "Stainless Steel Pipe",
-    tagline: "Corrosion-resistant stainless steel pipes for demanding environments",
+    tagline: "Procuring corrosion-resistant stainless steel pipes for demanding environments",
     overview:
-      "High-grade stainless steel pipes offering exceptional corrosion resistance, hygiene, and longevity. Suitable for food & beverage, pharmaceutical, chemical processing, and marine applications.",
+      "We procure and supply high-grade stainless steel pipes from certified mills — offering exceptional corrosion resistance, hygiene, and longevity. Suitable for food & beverage, pharmaceutical, chemical processing, and marine applications.",
     image: "/images/stainless-steel-pipe/stainless-1.png",
     overviewImage: "/images/stainless-steel-pipe/stainless-2.png",
     imageAlt: "Stainless steel pipes for food, pharma and chemical industries",
@@ -297,50 +247,104 @@ export const products = [
     ],
   },
 
-  /************ NBR Latex Gloves ******************/
+  /************ TMT Bar ******************/
   {
-    slug: "nbr-latex-gloves",
-    name: "NBR Latex Gloves",
-    tagline: "Industrial-grade NBR gloves for superior protection & comfort",
+    slug: "tmt-bar",
+    name: "TMT Bar",
+    tagline: "Sourcing high-strength TMT bars for construction and infrastructure projects",
     overview:
-      "High-quality Nitrile Butadiene Rubber (NBR) examination and industrial gloves offering excellent chemical resistance, puncture resistance, and latex-free protection. Ideal for medical, industrial, food service, and laboratory use.",
-    image: "/images/nbr-latext-gloves/medical-gloves.png",
-    overviewImage: "/images/nbr-latext-gloves/research-gloves.png",
-    imageAlt: "NBR latex-free nitrile gloves for medical and industrial protection",
+      "We source and supply Thermo-Mechanically Treated (TMT) bars from certified steel producers — offering superior rib geometry, high yield strength, ductility, and corrosion resistance. Ideal for RCC structures, bridges, flyovers, and high-rise buildings.",
+    image: "/images/tmtbar/1.png",
+    overviewImage: "/images/tmtbar/2.png",
+    imageAlt: "TMT reinforcement bars for construction and civil infrastructure",
     gallery: [
-      { src: "/images/nbr-latext-gloves/medical-gloves.png", alt: "Medical grade NBR nitrile examination gloves" },
-      { src: "/images/nbr-latext-gloves/gloves-2.png", alt: "Industrial NBR latex-free nitrile gloves" },
-      { src: "/images/nbr-latext-gloves/research-gloves.png", alt: "Laboratory and research grade NBR nitrile gloves" },
+      { src: "/images/tmtbar/1.png", alt: "TMT bars for RCC construction" },
+      { src: "/images/tmtbar/2.png", alt: "High-strength TMT reinforcement bars" },
+      { src: "/images/tmtbar/3.png", alt: "Fe 500 grade TMT bars" },
+      { src: "/images/tmtbar/4.png", alt: "TMT bar bundle for civil projects" },
+      { src: "/images/tmtbar/5.png", alt: "TMT bars stacked at site" },
+      { src: "/images/tmtbar/6.png", alt: "TMT reinforcement steel for bridges" },
     ],
     specifications_table: [
-      ["Material", "Nitrile Butadiene Rubber (NBR)"],
-      ["Sizes", "XS / S / M / L / XL / XXL"],
-      ["Thickness", "0.08 mm – 0.15 mm (examination grade)"],
-      ["Finish", "Powder-free / Powdered"],
-      ["Certification", "EN 374 / ASTM D6319 / FDA 21 CFR"],
+      ["Grade", "Fe 415 / Fe 500 / Fe 500D / Fe 550"],
+      ["Diameter", "8 mm – 32 mm"],
+      ["Length", "12 m (standard) / custom"],
+      ["Standard", "IS 1786 / ASTM A615 / BS 4449"],
+      ["Yield Strength", "415 – 550 MPa"],
     ],
     standards_table: [
-      ["Medical / Examination", "EN 455 / ASTM D6319"],
-      ["Chemical Resistance", "EN 374-1/2/3"],
-      ["US FDA Compliance", "FDA 21 CFR Part 177"],
-      ["CE Marking", "CE Category III (PPE)"],
+      ["Indian Standard", "IS 1786"],
+      ["US Standard", "ASTM A615"],
+      ["British Standard", "BS 4449"],
+      ["European", "EN 10080"],
     ],
     applications: [
       {
-        title: "Medical & Healthcare",
-        content: "Latex-free examination gloves for clinical, dental, and patient-care settings.",
+        title: "High-Rise Buildings",
+        content: "High yield TMT bars for multi-storey residential and commercial RCC construction.",
       },
       {
-        title: "Industrial & Manufacturing",
-        content: "Chemical and puncture-resistant gloves for factory, automotive, and assembly line workers.",
+        title: "Bridges & Flyovers",
+        content: "Superior ductility and seismic resistance for bridge decks and flyover structures.",
       },
       {
-        title: "Food Service & Processing",
-        content: "Food-safe nitrile gloves for food handling, preparation, and processing environments.",
+        title: "Industrial Structures",
+        content: "Warehouses, factories, and industrial sheds requiring high-load bearing reinforcement.",
       },
       {
-        title: "Laboratory & Research",
-        content: "High-dexterity gloves for laboratory, pharmaceutical, and research applications.",
+        title: "Infrastructure Projects",
+        content: "Dams, tunnels, metro rail, and road over-bridge projects across global markets.",
+      },
+    ],
+  },
+
+  /************ Valves ******************/
+  {
+    slug: "valves",
+    name: "Valves",
+    tagline: "Trading industrial valves for water, oil, gas & process pipeline systems",
+    overview:
+      "We trade and supply a comprehensive range of industrial valves — gate, butterfly, ball, check, and sluice — procured from certified manufacturers meeting international standards for water distribution, oil & gas, chemical, and fire protection systems across global markets.",
+    image: "/images/valves/1.png",
+    overviewImage: "/images/valves/2.png",
+    imageAlt: "Industrial valves for water, oil & gas pipeline systems",
+    gallery: [
+      { src: "/images/valves/1.png", alt: "Industrial valves for pipeline control" },
+      { src: "/images/valves/2.png", alt: "Butterfly valves for water systems" },
+      { src: "/images/valves/3.png", alt: "Gate valves for oil & gas pipelines" },
+      { src: "/images/valves/4.png", alt: "Ball valves for process industries" },
+      { src: "/images/valves/5.png", alt: "Check valves for water distribution" },
+      { src: "/images/valves/6.png", alt: "Sluice valves for municipal water supply" },
+    ],
+    specifications_table: [
+      ["Types", "Gate / Butterfly / Ball / Check / Sluice"],
+      ["Size Range", "DN 50 – DN 2000"],
+      ["Pressure Rating", "PN 10 / PN 16 / PN 25"],
+      ["Body Material", "Ductile Iron / Cast Iron / SS 316"],
+      ["Standard", "EN 1074 / AWWA C504 / API 6D"],
+    ],
+    standards_table: [
+      ["Water Systems", "EN 1074 / AWWA C504"],
+      ["Oil & Gas", "API 6D / API 600"],
+      ["Fire Protection", "UL / FM Approved"],
+      ["General Industrial", "BS 5163 / ISO 5208"],
+    ],
+    applications: [
+      {
+        title: "Water Distribution",
+        content: "Sluice and butterfly valves for municipal water supply and distribution networks.",
+      },
+      {
+        title: "Oil & Gas Pipelines",
+        content: "API-rated ball and gate valves for upstream, midstream, and downstream applications.",
+      },
+      {
+        title: "Chemical & Process",
+        content: "Corrosion-resistant valves for chemical plants and process industries.",
+      },
+      {
+        title: "Fire Protection",
+        content: "UL/FM listed valves for sprinkler systems and fire suppression networks.",
       },
     ],
   },
@@ -349,9 +353,9 @@ export const products = [
   {
     slug: "woodpellet",
     name: "Woodpellet",
-    tagline: "Premium biomass wood pellets for clean energy and industrial heating",
+    tagline: "Supplying premium biomass wood pellets for clean energy and industrial heating",
     overview:
-      "Woodpellets are a high-density, low-moisture renewable fuel produced from compressed sawdust and forestry by-products. Woodpellets offer consistent calorific value, low ash content, and a sustainable alternative to coal and fossil fuels for power generation, industrial boilers, and residential heating.",
+      "We source and supply high-density, low-moisture wood pellets from certified producers — made from compressed sawdust and forestry by-products. Offering consistent calorific value, low ash content, and a sustainable alternative to coal and fossil fuels for power generation, industrial boilers, and residential heating.",
     image: "/images/woodpellet/hero-image-1.png",
     overviewImage: "/images/woodpellet/images-2.png",
     imageAlt: "Premium wood pellets for renewable energy and industrial heating",
@@ -398,9 +402,9 @@ export const products = [
   {
     slug: "woodchar",
     name: "Woodchar",
-    tagline: "Premium woodchar for soil enrichment, carbon sequestration & more",
+    tagline: "Supplying premium woodchar for soil enrichment, carbon sequestration & more",
     overview:
-      "High-quality woodchar produced through controlled pyrolysis of agricultural and forestry biomass. Woodchar improves soil fertility, water retention, and microbial activity while locking carbon in the soil for centuries — a powerful tool for sustainable agriculture and carbon markets.",
+      "We source and supply high-quality woodchar from certified producers — made through controlled pyrolysis of agricultural and forestry biomass. Woodchar improves soil fertility, water retention, and microbial activity while locking carbon in the soil for centuries, making it a powerful tool for sustainable agriculture and carbon markets.",
     image: "/images/woodchar/woodchar-1.jpeg",
     overviewImage: "/images/woodchar/woodchar-2.jpeg",
     imageAlt: "Premium woodchar for soil enrichment and carbon sequestration",
@@ -459,8 +463,8 @@ export const industries = [
     description: "Road infrastructure, drainage, manhole covers, and urban utilities",
   },
   {
-    name: "Healthcare & PPE",
-    description: "Medical examination gloves and PPE for healthcare and industrial use",
+    name: "Construction & Infrastructure",
+    description: "TMT bars, industrial castings, and pipes for large-scale construction and civil infrastructure projects",
   },
   {
     name: "Sustainable Agriculture",
@@ -502,32 +506,32 @@ export const processSteps = [
 export const regionalOffices = [
   {
     region: "India (Head Office)",
-    address: "New Delhi, India",
-    role: "ASTF TRADING — Headquarters",
+    address: "Near Ideal Center, Connaught Place, New Delhi 110001",
+    role: "ASTF Metal Cast Solution — Headquarters",
     highlight: true,
   },
   {
     region: "United States",
     address: "United States",
-    role: "ASTF TRADING USA",
+    role: "ASTF Metal Cast Solution USA",
     highlight: false,
   },
   {
     region: "United Kingdom",
     address: "London, United Kingdom",
-    role: "ASTF TRADING UK",
+    role: "ASTF Metal Cast Solution UK",
     highlight: false,
   },
   {
     region: "Middle East & North Africa",
     address: "Dubai, United Arab Emirates",
-    role: "ASTF TRADING MENA",
+    role: "ASTF Metal Cast Solution MENA",
     highlight: false,
   },
   {
     region: "Southeast Asia",
     address: "Bangkok, Thailand / Jakarta, Indonesia",
-    role: "ASTF TRADING SEA",
+    role: "ASTF Metal Cast Solution SEA",
     highlight: false,
   },
 ];
@@ -535,7 +539,7 @@ export const regionalOffices = [
 export const timelineItems = [
   {
     year: "2010",
-    title: "ASTF TRADING Founded",
+    title: "ASTF Metal Cast Solution Founded",
     description: "Established as a global trading company with a focus on industrial materials and sustainable products.",
     major: true,
   },
